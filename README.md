@@ -1,91 +1,91 @@
-# SAVORA - Aplikasi Pemesanan Makanan
+# SAVORA - Food Ordering App
 
-SAVORA adalah aplikasi web pemesanan makanan (food delivery) yang dibangun dengan Laravel (backend) dan React (frontend). Pengguna dapat menjelajahi restoran, melihat menu, menambahkan pesanan ke keranjang, dan melakukan checkout.
+SAVORA is a food delivery web app built with Laravel (backend) and React (frontend). Users can browse restaurants, view menus, add items to the cart, and check out.
 
-## Fitur
+## Features
 
-- Beranda dengan restoran unggulan, kategori makanan, hidangan populer, dan penawaran spesial.
-- Halaman `/restaurants` dengan daftar restoran lengkap.
-- Halaman `/explore` untuk menjelajahi menu dan hidangan.
-- Halaman `/offers` untuk penawaran spesial.
-- Keranjang belanja (`/cart`) dengan ringkasan pesanan.
-- Halaman login (`/login`).
-- Tata letak responsif dengan navigasi bahasa Indonesia.
-- Proses pemesanan dalam tiga langkah sederhana (zigzag).
+- Home page with featured restaurants, food categories, popular dishes, and special offers.
+- `/restaurants` page with the full restaurant list.
+- `/explore` page to browse menus and dishes.
+- `/offers` page for special offers.
+- Shopping cart (`/cart`) with order summary.
+- Login page (`/login`).
+- Responsive layout with Indonesian UI text.
+- Three simple ordering steps in a zigzag layout.
 
-## Teknologi
+## Tech Stack
 
 - **Backend:** Laravel 13, PHP 8.3+
 - **Frontend:** React 19, React Router 7, Tailwind CSS 4
 - **Build tool:** Vite 8
-- **Database:** SQLite (default) / dapat diganti ke MySQL/PostgreSQL
-- **Ikon:** Lucide React
+- **Database:** SQLite (default) / can be switched to MySQL or PostgreSQL
+- **Icons:** Lucide React
 
-## Persyaratan
+## Requirements
 
 - PHP >= 8.3
 - Composer
-- Node.js >= 18 dan npm
-- SQLite (bawaan) atau database lain
+- Node.js >= 18 and npm
+- SQLite (built in) or another database
 
-## Instalasi
+## Installation
 
-1. Klon repositori:
+1. Clone the repository:
    ```bash
    git clone https://github.com/salsasabila16/savora-food.git
    cd savora-food
    ```
 
-2. Instal dependensi PHP:
+2. Install PHP dependencies:
    ```bash
    composer install
    ```
 
-3. Salin file environment dan generate key:
+3. Copy the environment file and generate the key:
    ```bash
    cp .env.example .env
    php artisan key:generate
    ```
 
-4. Buat database SQLite (jika menggunakan SQLite):
+4. Create the SQLite database (if using SQLite):
    ```bash
    touch database/database.sqlite
    ```
 
-5. Jalankan migrasi:
+5. Run migrations:
    ```bash
    php artisan migrate
    ```
 
-6. Instal dependensi JavaScript:
+6. Install JavaScript dependencies:
    ```bash
    npm install
    ```
 
-7. Build aset frontend:
+7. Build frontend assets:
    ```bash
    npm run build
    ```
 
-   Atau untuk pengembangan dengan hot reload:
+   Or for development with hot reload:
    ```bash
    npm run dev
    ```
 
-## Menjalankan Aplikasi
+## Running the App
 
 ```bash
 php artisan serve
 ```
 
-Aplikasi tersedia di `http://127.0.0.1:8000`.
+The app is available at `http://127.0.0.1:8000`.
 
-Untuk pengembangan penuh (server + Vite + queue + log):
+For full development (server + Vite + queue + logs):
 ```bash
 composer run dev
 ```
 
-## Struktur Direktori (Frontend)
+## Frontend Structure
 
 ```
 resources/js/
@@ -117,14 +117,14 @@ resources/js/
     └── mozzoData.js
 ```
 
-## Skrip yang Tersedia
+## Available Scripts
 
-- `npm run dev` - Menjalankan Vite dev server.
-- `npm run build` - Build aset untuk produksi.
-- `composer run dev` - Menjalankan server Laravel, Vite, queue, dan log sekaligus.
-- `php artisan test` - Menjalankan test.
+- `npm run dev` - Run the Vite dev server.
+- `npm run build` - Build assets for production.
+- `composer run dev` - Run the Laravel server, Vite, queue, and logs together.
+- `php artisan test` - Run tests.
 
-## Lisensi
+## License
 
-Proyek ini menggunakan lisensi MIT.
+This project is licensed under the MIT License.
 ```
