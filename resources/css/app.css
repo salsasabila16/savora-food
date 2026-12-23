@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --color-mozzo-orange: #F36B16;
+    --color-mozzo-orange-hover: #DF5D0C;
+    --color-mozzo-orange-light: #FF914D;
+    --color-mozzo-soft: #FFF0E5;
+    --color-mozzo-cream: #FFF7EF;
+    --color-mozzo-ink: #202020;
+    --color-mozzo-muted: #777777;
+    --color-mozzo-border: #EEEEEE;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #202020;
+    background-color: #FFFFFF;
+}
+
+body {
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbars for horizontal category strip on mobile */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}

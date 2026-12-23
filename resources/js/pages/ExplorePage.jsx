@@ -1,0 +1,217 @@
+import React, { useMemo, useState } from 'react';
+import { Search, Star, Plus, Check, SlidersHorizontal } from 'lucide-react';
+import { categories, allDishes } from '../data/mozzoData';
+import { useMozzo } from '../context/MozzoContext';
+
+export default function ExplorePage() {
+    const [searchQuery, setSearchQuery] = useState('');
+    const [selectedCategory, setSelectedCategory] = useState('all');
+    const [sortBy, setSortBy] = useState('popular');
+    const { addToCart, addedDishId } = useMozzo();
+
+    const filteredDishes = useMemo(() => {
+        const query = searchQuery.trim().toLowerCase();
+        const items = allDishes.filter((dish) => {
+            const matchesCategory =
+                selectedCategory === 'all' || dish.category === selectedCategory;
+            const matchesQuery =
+                !query ||
+                dish.name.toLowerCase().includes(query) ||
+                dish.restaurant.toLowerCase().includes(query);
+            return matchesCategory && matchesQuery;
+        });
+
+        if (sortBy === 'rating') {
+            return [...items].sort((a, b) => b.rating - a.rating);
+        }
+        if (sortBy === 'price-asc') {
+            return [...items].sort((a, b) => a.price - b.price);
+        }
+        if (sortBy === 'price-desc') {
+            return [...items].sort((a, b) => b.price - a.price);
+        }
+        return items;
+    }, [searchQuery, selectedCategory, sortBy]);
+
+    return (
+        <div className="bg-white">
+            {/* Page Header */}
+            <section className="bg-[#FFF7EF] border-b border-[#EEEEEE]">
+                <div className="max-w-[1240px] mx-auto px-6 py-12">
+                    <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
+                        Jelajahi Menu
+                    </span>
+                    <h1 className="text-[32px] sm:text-[42px] font-extrabold text-[#202020] tracking-tight">
+                        Temukan Makanan Lezat
+                    </h1>
+                    <p className="mt-2 text-[16px] text-[#777777] max-w-[540px]">
+                        Jelajahi hidangan pilihan dari dapur mitra kami, filter berdasarkan kategori, dan tambahkan favorit Anda langsung ke keranjang.
+                    </p>
+
+                    {/* Search & Sort Controls */}
+                    <div className="mt-8 flex flex-col md:flex-row items-stretch md:items-center gap-3.5">
+                        <div className="relative flex-1">
+                            <Search className="w-4 h-4 text-[#777777] absolute left-4 top-1/2 -translate-y-1/2" />
+                            <input
+                                type="text"
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                placeholder="Cari hidangan atau restoran (mis. Burger, Pasta, Sushi)..."
+                                className="w-full h-12 pl-11 pr-4 rounded-xl bg-white border border-[#EEEEEE] text-[14px] text-[#202020] placeholder:text-[#777777] focus:outline-none focus:border-[#F36B16]"
+                            />
+                        </div>
+
+                        <div className="flex items-center gap-2.5">
+                            <div className="inline-flex items-center gap-2 px-3.5 h-12 rounded-xl bg-white border border-[#EEEEEE] text-[14px] text-[#202020]">
+                                <SlidersHorizontal className="w-4 h-4 text-[#F36B16]" />
+                                <label htmlFor="explore-sort" className="text-[#777777] text-[13px] font-medium">
+                                    Urutkan:
+                                </label>
+                                <select
+                                    id="explore-sort"
+                                    value={sortBy}
+                                    onChange={(e) => setSortBy(e.target.value)}
+                                    className="bg-transparent font-semibold text-[#202020] focus:outline-none cursor-pointer"
+                                >
+                                    <option value="popular">Populer</option>
+                                    <option value="rating">Rating Tertinggi</option>
+                                    <option value="price-asc">Harga: Rendah ke Tinggi</option>
+                                    <option value="price-desc">Harga: Tinggi ke Rendah</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Category Filter Pills & Listings */}
+            <section className="max-w-[1240px] mx-auto px-6 py-12">
+                <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-3 mb-8">
+                    <button
+                        type="button"
+                        onClick={() => setSelectedCategory('all')}
+                        className={`px-4 py-2 rounded-full text-[13px] font-semibold shrink-0 transition-colors cursor-pointer ${
+                            selectedCategory === 'all'
+                                ? 'bg-[#F36B16] text-white'
+                                : 'bg-[#FFF7EF] text-[#202020] border border-[#EEEEEE] hover:border-[#FF914D]'
+                        }`}
+                    >
+                        Semua Kategori
+                    </button>
+                    {categories.map((cat) => (
+                        <button
+                            key={cat.id}
+                            type="button"
+                            onClick={() => setSelectedCategory(cat.id)}
+                            className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[13px] font-semibold shrink-0 transition-colors cursor-pointer ${
+                                selectedCategory === cat.id
+                                    ? 'bg-[#F36B16] text-white'
+                                    : 'bg-white text-[#202020] border border-[#EEEEEE] hover:bg-[#FFF7EF]'
+                            }`}
+                        >
+                            <img
+                                src={cat.image}
+                                alt={cat.name}
+                                className="w-6 h-6 rounded-full object-cover"
+                            />
+                            <span>{cat.name}</span>
+                        </button>
+                    ))}
+                </div>
+
+                {/* Results Count */}
+                <div className="flex items-center justify-between mb-6">
+                    <h2 className="text-[20px] font-bold text-[#202020]">
+                        Daftar Makanan Populer
+                    </h2>
+                    <span className="text-[13px] font-medium text-[#777777]">
+                        {filteredDishes.length} {filteredDishes.length === 1 ? 'hidangan' : 'hidangan'} ditemukan
+                    </span>
+                </div>
+
+                {filteredDishes.length === 0 ? (
+                    <div className="rounded-2xl border border-[#EEEEEE] bg-[#FFF7EF]/50 p-12 text-center">
+                        <p className="text-[16px] font-bold text-[#202020]">Tidak ada hidangan yang cocok dengan filter</p>
+                        <p className="mt-1 text-[14px] text-[#777777]">
+                            Coba hapus pencarian atau pilih kategori lain.
+                        </p>
+                        <button
+                            type="button"
+                            onClick={() => {
+                                setSearchQuery('');
+                                setSelectedCategory('all');
+                            }}
+                            className="mt-4 px-5 py-2.5 rounded-xl bg-[#F36B16] text-white text-[14px] font-semibold cursor-pointer"
+                        >
+                            Reset Filter
+                        </button>
+                    </div>
+                ) : (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        {filteredDishes.map((dish) => {
+                            const isJustDitambahkan = addedDishId === dish.id;
+                            return (
+                                <article
+                                    key={dish.id}
+                                    className="group bg-white rounded-[16px] border border-[#EEEEEE] overflow-hidden transition-all duration-200 hover:shadow-[0_12px_30px_rgba(32,32,32,0.06)] hover:border-[#FF914D]/40 flex flex-col"
+                                >
+                                    <div className="relative aspect-[4/3] overflow-hidden bg-[#FFF7EF]">
+                                        <img
+                                            src={dish.image}
+                                            alt={dish.name}
+                                            className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                                        />
+                                        <div className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/95 border border-[#EEEEEE] shadow-xs">
+                                            <Star className="w-3.5 h-3.5 text-[#F36B16] fill-[#F36B16]" />
+                                            <span className="text-[12px] font-bold text-[#202020]">
+                                                {dish.rating}
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div className="p-4 flex flex-col flex-1 justify-between">
+                                        <div>
+                                            <h3 className="text-[16px] font-bold text-[#202020] leading-snug">
+                                                {dish.name}
+                                            </h3>
+                                            <p className="mt-1 text-[13px] text-[#777777]">
+                                                {dish.restaurant}
+                                            </p>
+                                        </div>
+
+                                        <div className="mt-5 flex items-center justify-between gap-3">
+                                            <span className="text-[18px] font-extrabold text-[#202020]">
+                                                ${dish.price.toFixed(2)}
+                                            </span>
+                                            <button
+                                                type="button"
+                                                onClick={() => addToCart(dish)}
+                                                className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 cursor-pointer ${
+                                                    isJustDitambahkan
+                                                        ? 'bg-[#202020] text-white'
+                                                        : 'bg-[#F36B16] hover:bg-[#DF5D0C] text-white shadow-xs'
+                                                }`}
+                                            >
+                                                {isJustDitambahkan ? (
+                                                    <>
+                                                        <Check className="w-4 h-4" />
+                                                        <span>Ditambahkan</span>
+                                                    </>
+                                                ) : (
+                                                    <>
+                                                        <Plus className="w-4 h-4" />
+                                                        <span>Tambah ke Keranjang</span>
+                                                    </>
+                                                )}
+                                            </button>
+                                        </div>
+                                    </div>
+                                </article>
+                            );
+                        })}
+                    </div>
+                )}
+            </section>
+        </div>
+    );
+}

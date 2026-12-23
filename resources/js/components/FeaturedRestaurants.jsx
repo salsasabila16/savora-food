@@ -1,0 +1,106 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { Star, Clock, Heart, ArrowUpRight, Bike } from 'lucide-react';
+import { restaurants } from '../data/mozzoData';
+
+export default function FeaturedRestaurants({ favorites, onToggleFavorite, selectedCategory }) {
+    const filteredRestaurants = selectedCategory
+        ? restaurants.slice(0, 4).filter((r) => r.category === selectedCategory)
+        : restaurants.slice(0, 4);
+
+    const displayed = filteredRestaurants.length > 0 ? filteredRestaurants : restaurants.slice(0, 4);
+
+    return (
+        <section id="restaurants" className="bg-white py-14 lg:py-16">
+            <div className="max-w-[1240px] mx-auto px-6">
+                {/* Header */}
+                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
+                    <div>
+                        <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
+                            Restoran Populer
+                        </h2>
+                        <p className="mt-1.5 text-[15px] text-[#777777]">
+                            Temukan tempat yang disukai semua orang.
+                        </p>
+                    </div>
+                    <Link
+                        to="/restaurants"
+                        className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#F36B16] hover:text-[#DF5D0C] transition-colors"
+                    >
+                        <span>Lihat Semua Restoran</span>
+                        <ArrowUpRight className="w-4 h-4" />
+                    </Link>
+                </div>
+
+                {/* 4-column Responsive Grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    {displayed.map((restaurant) => {
+                        const isFav = favorites.includes(restaurant.id);
+                        return (
+                            <article
+                                key={restaurant.id}
+                                className="group bg-white rounded-[16px] border border-[#EEEEEE] overflow-hidden transition-all duration-200 hover:shadow-[0_12px_30px_rgba(32,32,32,0.06)] hover:border-[#FF914D]/40 flex flex-col"
+                            >
+                                {/* 4:3 Image */}
+                                <div className="relative aspect-[4/3] overflow-hidden bg-[#FFF7EF]">
+                                    <img
+                                        src={restaurant.image}
+                                        alt={restaurant.name}
+                                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                                    />
+                                    <button
+                                        type="button"
+                                        onClick={() => onToggleFavorite(restaurant.id)}
+                                        aria-label={`Favorite ${restaurant.name}`}
+                                        className="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/95 backdrop-blur-xs border border-[#EEEEEE] flex items-center justify-center shadow-xs hover:scale-105 transition-transform cursor-pointer"
+                                    >
+                                        <Heart
+                                            className={`w-4 h-4 transition-colors ${
+                                                isFav
+                                                    ? 'fill-[#F36B16] text-[#F36B16]'
+                                                    : 'text-[#202020]'
+                                            }`}
+                                        />
+                                    </button>
+                                </div>
+
+                                {/* Card Body */}
+                                <div className="p-4 flex flex-col flex-1 justify-between">
+                                    <div>
+                                        <div className="flex items-start justify-between gap-2">
+                                            <h3 className="text-[16px] font-bold text-[#202020] leading-snug group-hover:text-[#F36B16] transition-colors">
+                                                {restaurant.name}
+                                            </h3>
+                                            <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#FFF0E5] shrink-0">
+                                                <Star className="w-3.5 h-3.5 text-[#F36B16] fill-[#F36B16]" />
+                                                <span className="text-[12px] font-bold text-[#202020]">
+                                                    {restaurant.rating}
+                                                </span>
+                                            </div>
+                                        </div>
+                                        <p className="mt-1 text-[13px] text-[#777777]">
+                                            {restaurant.cuisine}
+                                        </p>
+                                    </div>
+
+                                    <div className="mt-4 pt-3 border-t border-[#EEEEEE] flex items-center justify-between text-[12px] font-medium text-[#777777]">
+                                        <span className="inline-flex items-center gap-1.5">
+                                            <Clock className="w-3.5 h-3.5 text-[#F36B16]" />
+                                            {restaurant.deliveryTime}
+                                        </span>
+                                        <span className="inline-flex items-center gap-1.5">
+                                            <Bike className="w-3.5 h-3.5 text-[#777777]" />
+                                            {restaurant.deliveryFee === 'Free'
+                                                ? 'Gratis ongkir'
+                                                : `${restaurant.deliveryFee} ongkir`}
+                                        </span>
+                                    </div>
+                                </div>
+                            </article>
+                        );
+                    })}
+                </div>
+            </div>
+        </section>
+    );
+}
