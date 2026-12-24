@@ -33,7 +33,7 @@ export default function HowItWorks() {
                     <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
                         Proses Sederhana
                     </span>
-                    <h2 className="text-[20px] sm:text-[24px] lg:text-[28px] font-bold text-[#202020] tracking-tight whitespace-nowrap">
+                    <h2 className="text-[22px] sm:text-[28px] lg:text-[34px] font-bold text-[#202020] tracking-tight whitespace-nowrap">
                         Makanan Favorit Anda dalam Tiga Langkah Sederhana
                     </h2>
                 </div>
@@ -53,7 +53,7 @@ export default function HowItWorks() {
                                         <img
                                             src={step.image}
                                             alt={step.title}
-                                            className="w-full max-w-[420px] h-auto object-contain mx-auto"
+                                            className="w-full max-w-[480px] h-auto object-contain mx-auto"
                                         />
                                     </div>
                                 </div>
@@ -62,7 +62,7 @@ export default function HowItWorks() {
                                 <div className={imageOnLeft ? 'lg:order-2' : 'lg:order-1'}>
                                     <div className="p-2">
                                         <div>
-                                            <h3 className="text-[22px] font-bold text-[#202020]">
+                                            <h3 className="text-[22px] font-bold text-[#F36B16]">
                                                 {step.title}
                                             </h3>
                                             <p className="mt-3 text-[15px] text-[#555555] leading-relaxed">

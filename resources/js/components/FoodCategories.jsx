@@ -3,7 +3,7 @@ import { categories } from '../data/mozzoData';
 
 export default function FoodCategories({ selectedCategory, onSelectCategory }) {
     return (
-        <section id="categories" className="bg-white py-14 lg:py-16 border-t border-[#EEEEEE]/70">
+        <section id="categories" className="bg-white mt-4 lg:mt-6 py-14 lg:py-16 border-t border-[#EEEEEE]/70">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
