@@ -17,7 +17,7 @@ export default function OffersPage() {
     return (
         <div className="bg-white">
             {/* Promotional Hero Banner */}
-            <section className="bg-[#FFF7EF] border-b border-[#EEEEEE]">
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="max-w-[1240px] mx-auto px-6 py-12 lg:py-16">
                     <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
                         <div className="max-w-[560px]">

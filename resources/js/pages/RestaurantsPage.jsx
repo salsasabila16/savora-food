@@ -29,7 +29,7 @@ export default function RestaurantsPage() {
     return (
         <div className="bg-white">
             {/* Page Header */}
-            <section className="bg-[#FFF7EF] border-b border-[#EEEEEE]">
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="max-w-[1240px] mx-auto px-6 py-12">
                     <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
                         Dapur Mitra
