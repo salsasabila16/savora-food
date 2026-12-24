@@ -1,13 +1,13 @@
 import React, { useMemo, useState } from 'react';
 import { Search, Star, Plus, Check, SlidersHorizontal } from 'lucide-react';
-import { categories, allDishes } from '../data/mozzoData';
-import { useMozzo } from '../context/MozzoContext';
+import { categories, allDishes } from '../data/savoraData';
+import { useSavora } from '../context/SavoraContext';
 
 export default function ExplorePage() {
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedCategory, setSelectedCategory] = useState('all');
     const [sortBy, setSortBy] = useState('popular');
-    const { addToCart, addedDishId } = useMozzo();
+    const { addToCart, addedDishId } = useSavora();
 
     const filteredDishes = useMemo(() => {
         const query = searchQuery.trim().toLowerCase();
@@ -36,15 +36,15 @@ export default function ExplorePage() {
     return (
         <div className="bg-white">
             {/* Page Header */}
-            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[360px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[420px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="relative z-10 max-w-[1240px] mx-auto px-6 py-12 lg:py-16">
                     <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
                         Jelajahi Menu
                     </span>
-                    <h1 className="text-[32px] sm:text-[42px] font-extrabold text-[#202020] tracking-tight">
+                    <h1 className="text-[32px] sm:text-[42px] font-extrabold text-white tracking-tight">
                         Temukan Makanan Lezat
                     </h1>
-                    <p className="mt-2 text-[16px] text-[#777777] max-w-[540px]">
+                    <p className="mt-2 text-[16px] text-white/80 max-w-[540px]">
                         Jelajahi hidangan pilihan dari dapur mitra kami, filter berdasarkan kategori, dan tambahkan favorit Anda langsung ke keranjang.
                     </p>
 

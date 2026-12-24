@@ -90,7 +90,7 @@ composer run dev
 ```
 resources/js/
 ├── App.jsx
-├── MozzoApp.jsx
+├── SavoraApp.jsx
 ├── components/
 │   ├── Navbar.jsx
 │   ├── Footer.jsx
@@ -101,10 +101,10 @@ resources/js/
 │   ├── SpecialOffers.jsx
 │   ├── CustomerReviews.jsx
 │   ├── HowItWorks.jsx
-│   ├── WhyChooseMozzo.jsx
+│   ├── WhyChooseSavora.jsx
 │   ├── DownloadApp.jsx
 │   ├── CartDrawer.jsx
-│   └── MozzoLogo.jsx
+│   └── SavoraLogo.jsx
 ├── pages/
 │   ├── ExplorePage.jsx
 │   ├── RestaurantsPage.jsx
@@ -112,9 +112,9 @@ resources/js/
 │   ├── CartPage.jsx
 │   └── LoginPage.jsx
 ├── context/
-│   └── MozzoContext.jsx
+│   └── SavoraContext.jsx
 └── data/
-    └── mozzoData.js
+    └── savoraData.js
 ```
 
 ## Available Scripts

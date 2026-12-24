@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Lock, ArrowRight, CheckCircle2 } from 'lucide-react';
-import MozzoLogo from '../components/MozzoLogo';
+import SavoraLogo from '../components/SavoraLogo';
 
 export default function MasukPage() {
     const [isRegisterMode, setIsRegisterMode] = useState(false);
@@ -19,7 +19,7 @@ export default function MasukPage() {
             <div className="max-w-[1240px] mx-auto px-6">
                 <div className="max-w-[440px] mx-auto bg-white rounded-[24px] border border-[#EEEEEE] p-8 sm:p-10 shadow-[0_12px_34px_rgba(32,32,32,0.05)]">
                     <div className="flex justify-center mb-6">
-                        <MozzoLogo />
+                        <SavoraLogo />
                     </div>
 
                     <div className="text-center mb-7">

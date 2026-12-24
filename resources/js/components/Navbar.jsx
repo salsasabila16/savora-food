@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { ShoppingBag, Globe, Menu, X, ChevronDown } from 'lucide-react';
-import MozzoLogo from './MozzoLogo';
-import { useMozzo } from '../context/MozzoContext';
+import SavoraLogo from './SavoraLogo';
+import { useSavora } from '../context/SavoraContext';
 
 const navLinks = [
     { label: 'Beranda', to: '/', end: true },
@@ -13,13 +13,13 @@ const navLinks = [
 
 export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
-    const { totalCartCount, language, setLanguage } = useMozzo();
+    const { totalCartCount, language, setLanguage } = useSavora();
 
     return (
         <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-sm border-b border-[#EEEEEE]">
             <div className="max-w-[1240px] mx-auto px-6 h-[72px] flex items-center justify-between gap-4">
                 {/* Left: Brand */}
-                <MozzoLogo />
+                <SavoraLogo />
 
                 {/* Center: Navigation Links */}
                 <nav className="hidden md:flex items-center gap-8" aria-label="Primary Navigation">

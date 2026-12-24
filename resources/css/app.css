@@ -6,14 +6,14 @@
 
 @theme {
     --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --color-mozzo-orange: #F36B16;
-    --color-mozzo-orange-hover: #DF5D0C;
-    --color-mozzo-orange-light: #FF914D;
-    --color-mozzo-soft: #FFF0E5;
-    --color-mozzo-cream: #FFF7EF;
-    --color-mozzo-ink: #202020;
-    --color-mozzo-muted: #777777;
-    --color-mozzo-border: #EEEEEE;
+    --color-savora-orange: #F36B16;
+    --color-savora-orange-hover: #DF5D0C;
+    --color-savora-orange-light: #FF914D;
+    --color-savora-soft: #FFF0E5;
+    --color-savora-cream: #FFF7EF;
+    --color-savora-ink: #202020;
+    --color-savora-muted: #777777;
+    --color-savora-border: #EEEEEE;
 }
 
 html {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { categories } from '../data/mozzoData';
+import { categories } from '../data/savoraData';
 
 export default function FoodCategories({ selectedCategory, onSelectCategory }) {
     return (

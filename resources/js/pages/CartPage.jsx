@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ShoppingBag, Plus, Minus, Trash2, ArrowRight, CheckCircle2 } from 'lucide-react';
-import { useMozzo } from '../context/MozzoContext';
+import { useSavora } from '../context/SavoraContext';
 
 export default function CartPage() {
-    const { cartItems, updateQuantity, removeItem, clearCart, subtotal } = useMozzo();
+    const { cartItems, updateQuantity, removeItem, clearCart, subtotal } = useSavora();
     const [orderPlaced, setOrderPlaced] = useState(false);
 
     const deliveryFee = cartItems.length === 0 ? 0 : subtotal >= 25 ? 0 : 2.50;

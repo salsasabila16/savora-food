@@ -1,7 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import { MozzoProvider } from './context/MozzoContext';
+import { SavoraProvider } from './context/SavoraContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
@@ -13,7 +13,7 @@ import LoginPage from './pages/LoginPage';
 
 function App() {
     return (
-        <MozzoProvider>
+        <SavoraProvider>
             <BrowserRouter>
                 <div className="min-h-screen flex flex-col bg-white text-[#202020]">
                     <Navbar />
@@ -30,7 +30,7 @@ function App() {
                     <Footer />
                 </div>
             </BrowserRouter>
-        </MozzoProvider>
+        </SavoraProvider>
     );
 }
 

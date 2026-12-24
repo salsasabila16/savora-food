@@ -4,15 +4,15 @@ import FoodCategories from '../components/FoodCategories';
 import FeaturedRestaurants from '../components/FeaturedRestaurants';
 import PopularDishes from '../components/PopularDishes';
 import SpecialOffers from '../components/SpecialOffers';
-import WhyChooseMozzo from '../components/WhyChooseMozzo';
+import WhyChooseSavora from '../components/WhyChooseSavora';
 import HowItWorks from '../components/HowItWorks';
 import CustomerReviews from '../components/CustomerReviews';
 import DownloadApp from '../components/DownloadApp';
-import { useMozzo } from '../context/MozzoContext';
+import { useSavora } from '../context/SavoraContext';
 
 export default function HomePage() {
     const [selectedCategory, setSelectedCategory] = useState(null);
-    const { favorites, toggleFavorite, addToCart, addedDishId } = useMozzo();
+    const { favorites, toggleFavorite, addToCart, addedDishId } = useSavora();
 
     return (
         <>
@@ -31,7 +31,7 @@ export default function HomePage() {
                 addedDishId={addedDishId}
             />
             <SpecialOffers />
-            <WhyChooseMozzo />
+            <WhyChooseSavora />
             <HowItWorks />
             <CustomerReviews />
             <DownloadApp />

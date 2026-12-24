@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import MozzoLogo from './MozzoLogo';
+import SavoraLogo from './SavoraLogo';
 
 const socialLinks = [
     {
@@ -38,7 +38,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
                     {/* Column 1: Brand */}
                     <div>
-                        <MozzoLogo />
+                        <SavoraLogo />
                         <p className="mt-4 text-[14px] font-bold text-[#202020]">
                             Makanan Lezat. Momen Lebih Baik.
                         </p>

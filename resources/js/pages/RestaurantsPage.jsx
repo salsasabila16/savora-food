@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Search, Star, Clock, Bike, Heart } from 'lucide-react';
-import { restaurants } from '../data/mozzoData';
-import { useMozzo } from '../context/MozzoContext';
+import { restaurants } from '../data/savoraData';
+import { useSavora } from '../context/SavoraContext';
 
 const cuisineFilters = ['Semua', 'Burger', 'Italian', 'Jepang', 'Mangkuk Sehat'];
 
@@ -9,7 +9,7 @@ export default function RestaurantsPage() {
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedCuisine, setSelectedCuisine] = useState('Semua');
     const [freeDeliveryOnly, setFreeDeliveryOnly] = useState(false);
-    const { favorites, toggleFavorite } = useMozzo();
+    const { favorites, toggleFavorite } = useSavora();
 
     const filteredRestaurants = useMemo(() => {
         const query = searchQuery.trim().toLowerCase();
@@ -29,15 +29,15 @@ export default function RestaurantsPage() {
     return (
         <div className="bg-white">
             {/* Page Header */}
-            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[360px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[420px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="max-w-[1240px] mx-auto px-6 py-12 lg:py-16">
                     <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
                         Dapur Mitra
                     </span>
-                    <h1 className="text-[32px] sm:text-[42px] font-extrabold text-[#202020] tracking-tight">
+                    <h1 className="text-[32px] sm:text-[42px] font-extrabold text-white tracking-tight">
                         Jelajahi Restoran
                     </h1>
-                    <p className="mt-2 text-[16px] text-[#777777] max-w-[540px]">
+                    <p className="mt-2 text-[16px] text-white/80 max-w-[540px]">
                         Temukan bistro unggulan, pizzeria panggang kayu, dan dapur segar yang mengantar ke pintu Anda.
                     </p>
 

@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>SAVORA - Makanan</title>
+        <link rel="icon" type="image/png" href="/logo-savora.png">
         <meta name="description" content="Jelajahi restoran favorit Anda dan nikmati makanan lezat yang diantar segar ke pintu Anda bersama SAVORA.">
 
         <link rel="preconnect" href="https://fonts.googleapis.com">

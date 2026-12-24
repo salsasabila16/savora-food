@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Copy, Check, Tag, ArrowRight } from 'lucide-react';
-import { specialOffers } from '../data/mozzoData';
+import { specialOffers } from '../data/savoraData';
 
 export default function OffersPage() {
     const [copiedCode, setDisalinCode] = useState(null);
@@ -17,7 +17,7 @@ export default function OffersPage() {
     return (
         <div className="bg-white">
             {/* Promotional Hero Banner */}
-            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[360px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[420px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="max-w-[1240px] mx-auto px-6 py-12 lg:py-16">
                     <div className="flex flex-col lg:flex-row items-center justify-between gap-10">
                         <div className="max-w-[560px]">
@@ -25,10 +25,10 @@ export default function OffersPage() {
                                 <Tag className="w-3.5 h-3.5" />
                                 <span>Promo Eksklusif SAVORA</span>
                             </span>
-                            <h1 className="mt-4 text-[34px] sm:text-[44px] font-extrabold text-[#202020] leading-[1.12] tracking-tight">
+                            <h1 className="mt-4 text-[34px] sm:text-[44px] font-extrabold text-white leading-[1.12] tracking-tight">
                                 Hemat Lebih Banyak untuk Setiap Selera.
                             </h1>
-                            <p className="mt-3 text-[16px] text-[#777777] leading-relaxed">
+                            <p className="mt-3 text-[16px] text-white/80 leading-relaxed">
                                 Buka promo restoran harian, penawaran beli satu gratis satu akhir pekan, dan diskon makanan pilihan.
                             </p>
                             <div className="mt-7">

@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useState } from 'react';
 
-const MozzoContext = createContext(null);
+const SavoraContext = createContext(null);
 
-export function MozzoProvider({ children }) {
+export function SavoraProvider({ children }) {
     const [favorites, setFavorites] = useState(['ember-burger-house']);
     const [cartItems, setCartItems] = useState([
         {
@@ -61,7 +61,7 @@ export function MozzoProvider({ children }) {
     const subtotal = cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
     return (
-        <MozzoContext.Provider
+        <SavoraContext.Provider
             value={{
                 favorites,
                 toggleFavorite,
@@ -78,14 +78,14 @@ export function MozzoProvider({ children }) {
             }}
         >
             {children}
-        </MozzoContext.Provider>
+        </SavoraContext.Provider>
     );
 }
 
-export function useMozzo() {
-    const ctx = useContext(MozzoContext);
+export function useSavora() {
+    const ctx = useContext(SavoraContext);
     if (!ctx) {
-        throw new Error('useMozzo must be used within MozzoProvider');
+        throw new Error('useSavora must be used within SavoraProvider');
     }
     return ctx;
 }

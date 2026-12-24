@@ -1,6 +1,6 @@
 import React from 'react';
 import { Star, Plus, Check } from 'lucide-react';
-import { popularDishes } from '../data/mozzoData';
+import { popularDishes } from '../data/savoraData';
 
 export default function PopularDishes({ onAddToCart, addedDishId }) {
     return (
@@ -45,22 +45,22 @@ export default function PopularDishes({ onAddToCart, addedDishId }) {
                                 {/* Product Info */}
                                 <div className="p-4 flex flex-col flex-1 justify-between">
                                     <div>
-                                        <h3 className="text-[16px] font-bold text-[#202020] leading-snug">
+                                        <h3 className="text-[16px] font-bold text-[#202020] leading-snug line-clamp-2 min-h-[2.5rem]">
                                             {dish.name}
                                         </h3>
-                                        <p className="mt-1 text-[13px] text-[#777777]">
+                                        <p className="mt-1 text-[13px] text-[#777777] line-clamp-1">
                                             {dish.restaurant}
                                         </p>
                                     </div>
 
                                     <div className="mt-5 flex items-center justify-between gap-3">
-                                        <span className="text-[18px] font-extrabold text-[#202020]">
+                                        <span className="text-[18px] font-extrabold text-[#202020] whitespace-nowrap">
                                             ${dish.price.toFixed(2)}
                                         </span>
                                         <button
                                             type="button"
                                             onClick={() => onAddToCart(dish)}
-                                            className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 cursor-pointer ${
+                                            className={`inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 cursor-pointer whitespace-nowrap ${
                                                 isJustDitambahkan
                                                     ? 'bg-[#202020] text-white'
                                                     : 'bg-[#F36B16] hover:bg-[#DF5D0C] text-white shadow-xs'
@@ -68,13 +68,13 @@ export default function PopularDishes({ onAddToCart, addedDishId }) {
                                         >
                                             {isJustDitambahkan ? (
                                                 <>
-                                                    <Check className="w-4 h-4" />
+                                                    <Check className="w-4 h-4 shrink-0" />
                                                     <span>Ditambahkan</span>
                                                 </>
                                             ) : (
                                                 <>
-                                                    <Plus className="w-4 h-4" />
-                                                    <span>Tambah ke Keranjang</span>
+                                                    <Plus className="w-4 h-4 shrink-0" />
+                                                    <span>Tambah</span>
                                                 </>
                                             )}
                                         </button>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Star } from 'lucide-react';
-import { reviews } from '../data/mozzoData';
+import { reviews } from '../data/savoraData';
 
 export default function CustomerReviews() {
     return (
