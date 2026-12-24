@@ -36,7 +36,7 @@ export default function ExplorePage() {
     return (
         <div className="bg-white">
             {/* Page Header */}
-            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
+            <section className="relative bg-cover bg-center bg-no-repeat border-b border-[#EEEEEE] min-h-[360px]" style={{ backgroundImage: "url('/assets/restorant/savora-restorant.png')" }}>
                 <div className="relative z-10 max-w-[1240px] mx-auto px-6 py-12 lg:py-16">
                     <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
                         Jelajahi Menu
