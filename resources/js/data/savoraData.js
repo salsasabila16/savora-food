@@ -1015,7 +1015,9 @@ export const specialOffers = [
         code: 'MOZZO50',
         restaurant: 'Ember Burger House',
         cta: 'Pesan Burger',
-        image: '/images/offers/offer-burger.jpg',
+        price: 12.00,
+        originalPrice: 24.00,
+        image: '/assets/restorant/poto2.png',
     },
     {
         id: 'offer-pizzas',
@@ -1026,7 +1028,9 @@ export const specialOffers = [
         code: 'BOGOPIZZA',
         restaurant: 'Forno di Roma',
         cta: 'Klaim Penawaran',
-        image: '/images/offers/offer-pizza.jpg',
+        price: 13.00,
+        originalPrice: 26.00,
+        image: '/assets/restorant/poto3.png',
     },
     {
         id: 'offer-meals',
@@ -1037,7 +1041,9 @@ export const specialOffers = [
         code: 'FRESH30',
         restaurant: 'Verde Kitchen & Co.',
         cta: 'Jelajahi Promo',
-        image: '/images/offers/offer-meals.jpg',
+        price: 14.00,
+        originalPrice: 20.00,
+        image: '/assets/restorant/poto1.png',
     },
 ];
 

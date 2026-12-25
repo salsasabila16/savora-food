@@ -8,7 +8,7 @@ import SpecialOffers from './components/SpecialOffers';
 import WhyChooseSavora from './components/WhyChooseSavora';
 import HowItWorks from './components/HowItWorks';
 import CustomerReviews from './components/CustomerReviews';
-import DownloadApp from './components/DownloadApp';
+import OrderCTA from './components/OrderCTA';
 import Footer from './components/Footer';
 import CartDrawer from './components/CartDrawer';
 
@@ -86,7 +86,7 @@ export default function SavoraApp() {
                 <WhyChooseSavora />
                 <HowItWorks />
                 <CustomerReviews />
-                <DownloadApp />
+                <OrderCTA />
             </main>
 
             <Footer />

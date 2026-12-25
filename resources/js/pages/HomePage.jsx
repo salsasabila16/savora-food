@@ -7,7 +7,7 @@ import SpecialOffers from '../components/SpecialOffers';
 import WhyChooseSavora from '../components/WhyChooseSavora';
 import HowItWorks from '../components/HowItWorks';
 import CustomerReviews from '../components/CustomerReviews';
-import DownloadApp from '../components/DownloadApp';
+import OrderCTA from '../components/OrderCTA';
 import { useSavora } from '../context/SavoraContext';
 
 export default function HomePage() {
@@ -34,7 +34,7 @@ export default function HomePage() {
             <WhyChooseSavora />
             <HowItWorks />
             <CustomerReviews />
-            <DownloadApp />
+            <OrderCTA />
         </>
     );
 }
