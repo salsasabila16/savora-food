@@ -1,0 +1,37 @@
+[
+  {
+    "id": "burger",
+    "name": "Burger",
+    "image": "/images/categories/burger.jpg"
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "image": "/images/categories/pizza.jpg"
+  },
+  {
+    "id": "sushi",
+    "name": "Sushi",
+    "image": "/images/categories/sushi.jpg"
+  },
+  {
+    "id": "rice-bowls",
+    "name": "Mangkuk Nasi",
+    "image": "/images/categories/rice-bowls.jpg"
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "image": "/images/categories/pasta.jpg"
+  },
+  {
+    "id": "drinks",
+    "name": "Minuman",
+    "image": "/images/categories/drinks.jpg"
+  },
+  {
+    "id": "desserts",
+    "name": "Hidangan Penutup",
+    "image": "/images/categories/desserts.jpg"
+  }
+]

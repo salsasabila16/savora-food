@@ -1,0 +1,842 @@
+[
+  {
+    "id": "classic-beef-burger",
+    "name": "Classic Beef Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.7,
+    "price": 9.848274269811526,
+    "image": "https://images.pexels.com/photos/33502810/pexels-photo-33502810.jpeg?cs=srgb&dl=pexels-mehmetography-2153058108-33502810.jpg&fm=jpg",
+    "description": "Nikmati Classic Beef Burger segar dari SAVORA."
+  },
+  {
+    "id": "double-cheese-burger",
+    "name": "Double Cheese Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.8,
+    "price": 10.829954451247978,
+    "image": "https://images.pexels.com/photos/36007382/pexels-photo-36007382.jpeg?cs=srgb&dl=pexels-hacihuseyinerol-36007382.jpg&fm=jpg",
+    "description": "Nikmati Double Cheese Burger segar dari SAVORA."
+  },
+  {
+    "id": "crispy-chicken-burger",
+    "name": "Crispy Chicken Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.9,
+    "price": 14.910360800252455,
+    "image": "https://images.pexels.com/photos/15010285/pexels-photo-15010285.jpeg?cs=srgb&dl=pexels-natan-machado-fotografia-gastronomica-162809799-15010285.jpg&fm=jpg",
+    "description": "Nikmati Crispy Chicken Burger segar dari SAVORA."
+  },
+  {
+    "id": "bbq-beef-burger",
+    "name": "BBQ Beef Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 5,
+    "price": 14.075215122769468,
+    "image": "https://images.pexels.com/photos/12325102/pexels-photo-12325102.jpeg?cs=srgb&dl=pexels-thegoodburger-12325102.jpg&fm=jpg",
+    "description": "Nikmati BBQ Beef Burger segar dari SAVORA."
+  },
+  {
+    "id": "mushroom-swiss-burger",
+    "name": "Mushroom Swiss Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.7,
+    "price": 17.509056504868227,
+    "image": "https://images.pexels.com/photos/12325094/pexels-photo-12325094.jpeg?cs=srgb&dl=pexels-thegoodburger-12325094.jpg&fm=jpg",
+    "description": "Nikmati Mushroom Swiss Burger segar dari SAVORA."
+  },
+  {
+    "id": "spicy-chicken-burger",
+    "name": "Spicy Chicken Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.8,
+    "price": 8.129205904907629,
+    "image": "https://images.pexels.com/photos/12325098/pexels-photo-12325098.jpeg?cs=srgb&dl=pexels-thegoodburger-12325098.jpg&fm=jpg",
+    "description": "Nikmati Spicy Chicken Burger segar dari SAVORA."
+  },
+  {
+    "id": "smoked-beef-burger",
+    "name": "Smoked Beef Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.9,
+    "price": 12.097274748441203,
+    "image": "https://images.pexels.com/photos/18796078/pexels-photo-18796078.jpeg?cs=srgb&dl=pexels-foodphotography-18796078.jpg&fm=jpg",
+    "description": "Nikmati Smoked Beef Burger segar dari SAVORA."
+  },
+  {
+    "id": "black-pepper-burger",
+    "name": "Black Pepper Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 5,
+    "price": 13.64348120862166,
+    "image": "https://images.pexels.com/photos/18796075/pexels-photo-18796075.jpeg?cs=srgb&dl=pexels-foodphotography-18796075.jpg&fm=jpg",
+    "description": "Nikmati Black Pepper Burger segar dari SAVORA."
+  },
+  {
+    "id": "hawaiian-chicken-burger",
+    "name": "Hawaiian Chicken Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.7,
+    "price": 15.104164916539071,
+    "image": "https://images.pexels.com/photos/15076700/pexels-photo-15076700.jpeg?cs=srgb&dl=pexels-nshakya-15076700.jpg&fm=jpg",
+    "description": "Nikmati Hawaiian Chicken Burger segar dari SAVORA."
+  },
+  {
+    "id": "fish-fillet-burger",
+    "name": "Fish Fillet Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.8,
+    "price": 19.850785184587863,
+    "image": "https://images.pexels.com/photos/7764700/pexels-photo-7764700.jpeg?cs=srgb&dl=pexels-tahaasamett-7764700.jpg&fm=jpg",
+    "description": "Nikmati Fish Fillet Burger segar dari SAVORA."
+  },
+  {
+    "id": "korean-spicy-burger",
+    "name": "Korean Spicy Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 4.9,
+    "price": 11.992805628714228,
+    "image": "https://images.pexels.com/photos/31119082/pexels-photo-31119082.jpeg?cs=srgb&dl=pexels-augustocarneirojr-31119082.jpg&fm=jpg",
+    "description": "Nikmati Korean Spicy Burger segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-burger",
+    "name": "Signature SAVORA Burger",
+    "restaurant": "SAVORA Kitchen",
+    "category": "burger",
+    "rating": 5,
+    "price": 11.460173764339608,
+    "image": "https://images.pexels.com/photos/19055681/pexels-photo-19055681.jpeg?cs=srgb&dl=pexels-arjunn-la-1561931-19055681.jpg&fm=jpg",
+    "description": "Nikmati Signature SAVORA Burger segar dari SAVORA."
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "Margherita Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.7,
+    "price": 11.989103014962776,
+    "image": "https://images.pexels.com/photos/6068717/pexels-photo-6068717.jpeg?cs=srgb&dl=pexels-dariogarcia-6068717.jpg&fm=jpg",
+    "description": "Nikmati Margherita Pizza segar dari SAVORA."
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Pepperoni Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.8,
+    "price": 11.258764719021281,
+    "image": "https://images.pexels.com/photos/5903382/pexels-photo-5903382.jpeg?cs=srgb&dl=pexels-roman-odintsov-5903382.jpg&fm=jpg",
+    "description": "Nikmati Pepperoni Pizza segar dari SAVORA."
+  },
+  {
+    "id": "bbq-chicken-pizza",
+    "name": "BBQ Chicken Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.9,
+    "price": 14.293386573003795,
+    "image": "https://images.pexels.com/photos/9685264/pexels-photo-9685264.jpeg?cs=srgb&dl=pexels-matreding-9685264.jpg&fm=jpg",
+    "description": "Nikmati BBQ Chicken Pizza segar dari SAVORA."
+  },
+  {
+    "id": "meat-lovers-pizza",
+    "name": "Meat Lovers Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 5,
+    "price": 17.505233351349457,
+    "image": "https://images.pexels.com/photos/31596394/pexels-photo-31596394.jpeg?cs=srgb&dl=pexels-sonali-mehta-1514525371-31596394.jpg&fm=jpg",
+    "description": "Nikmati Meat Lovers Pizza segar dari SAVORA."
+  },
+  {
+    "id": "hawaiian-pizza",
+    "name": "Hawaiian Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.7,
+    "price": 19.085206374346686,
+    "image": "https://images.pexels.com/photos/20882533/pexels-photo-20882533.jpeg?cs=srgb&dl=pexels-renestrgar-20882533.jpg&fm=jpg",
+    "description": "Nikmati Hawaiian Pizza segar dari SAVORA."
+  },
+  {
+    "id": "four-cheese-pizza",
+    "name": "Four Cheese Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.8,
+    "price": 10.073291602671098,
+    "image": "https://images.pexels.com/photos/30478775/pexels-photo-30478775.jpeg?cs=srgb&dl=pexels-rodrigo-ortega-2044210904-30478775.jpg&fm=jpg",
+    "description": "Nikmati Four Cheese Pizza segar dari SAVORA."
+  },
+  {
+    "id": "mushroom-pizza",
+    "name": "Mushroom Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.9,
+    "price": 11.0004549059349,
+    "image": "https://images.pexels.com/photos/16890470/pexels-photo-16890470.jpeg?cs=srgb&dl=pexels-renestrgar-16890470.jpg&fm=jpg",
+    "description": "Nikmati Mushroom Pizza segar dari SAVORA."
+  },
+  {
+    "id": "seafood-pizza",
+    "name": "Seafood Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 5,
+    "price": 13.914645549363412,
+    "image": "https://images.pexels.com/photos/35759997/pexels-photo-35759997.jpeg?cs=srgb&dl=pexels-willians-huerta-2157111846-35759997.jpg&fm=jpg",
+    "description": "Nikmati Seafood Pizza segar dari SAVORA."
+  },
+  {
+    "id": "beef-supreme-pizza",
+    "name": "Beef Supreme Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.7,
+    "price": 15.853719376360083,
+    "image": "https://images.pexels.com/photos/35760010/pexels-photo-35760010.jpeg?cs=srgb&dl=pexels-willians-huerta-2157111846-35760010.jpg&fm=jpg",
+    "description": "Nikmati Beef Supreme Pizza segar dari SAVORA."
+  },
+  {
+    "id": "chicken-pesto-pizza",
+    "name": "Chicken Pesto Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.8,
+    "price": 17.675791456211048,
+    "image": "https://images.pexels.com/photos/36430039/pexels-photo-36430039.jpeg?cs=srgb&dl=pexels-willians-huerta-2157111846-36430039.jpg&fm=jpg",
+    "description": "Nikmati Chicken Pesto Pizza segar dari SAVORA."
+  },
+  {
+    "id": "spicy-italian-pizza",
+    "name": "Spicy Italian Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 4.9,
+    "price": 10.45534444000213,
+    "image": "https://images.pexels.com/photos/3731422/pexels-photo-3731422.jpeg?cs=srgb&dl=pexels-horizon-content-2100060-3731422.jpg&fm=jpg",
+    "description": "Nikmati Spicy Italian Pizza segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-pizza",
+    "name": "Signature SAVORA Pizza",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pizza",
+    "rating": 5,
+    "price": 11.105539650926566,
+    "image": "https://images.pexels.com/photos/27582714/pexels-photo-27582714.jpeg?cs=srgb&dl=pexels-collab-media-173741945-27582714.jpg&fm=jpg",
+    "description": "Nikmati Signature SAVORA Pizza segar dari SAVORA."
+  },
+  {
+    "id": "salmon-nigiri",
+    "name": "Salmon Nigiri",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.7,
+    "price": 11.758153519364436,
+    "image": "https://images.pexels.com/photos/11463204/pexels-photo-11463204.jpeg?cs=srgb&dl=pexels-moises-ribeiro-121009898-11463204.jpg&fm=jpg",
+    "description": "Nikmati Salmon Nigiri segar dari SAVORA."
+  },
+  {
+    "id": "tuna-nigiri",
+    "name": "Tuna Nigiri",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.8,
+    "price": 13.186765428101888,
+    "image": "https://images.pexels.com/photos/11064614/pexels-photo-11064614.jpeg?cs=srgb&dl=pexels-natan-machado-fotografia-gastronomica-162809799-11064614.jpg&fm=jpg",
+    "description": "Nikmati Tuna Nigiri segar dari SAVORA."
+  },
+  {
+    "id": "california-roll",
+    "name": "California Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.9,
+    "price": 15.134481407564941,
+    "image": "https://images.pexels.com/photos/28291554/pexels-photo-28291554.jpeg?cs=srgb&dl=pexels-valeriya-28291554.jpg&fm=jpg",
+    "description": "Nikmati California Roll segar dari SAVORA."
+  },
+  {
+    "id": "dragon-roll",
+    "name": "Dragon Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 5,
+    "price": 15.510365671954457,
+    "image": "https://images.pexels.com/photos/7719911/pexels-photo-7719911.jpeg?cs=srgb&dl=pexels-panerai-7719911.jpg&fm=jpg",
+    "description": "Nikmati Dragon Roll segar dari SAVORA."
+  },
+  {
+    "id": "salmon-avocado-roll",
+    "name": "Salmon Avocado Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.7,
+    "price": 16.384215207102336,
+    "image": "https://images.pexels.com/photos/17584442/pexels-photo-17584442.jpeg?cs=srgb&dl=pexels-rasul70-17584442.jpg&fm=jpg",
+    "description": "Nikmati Salmon Avocado Roll segar dari SAVORA."
+  },
+  {
+    "id": "spicy-tuna-roll",
+    "name": "Spicy Tuna Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.8,
+    "price": 11.80923344932241,
+    "image": "https://images.pexels.com/photos/11176614/pexels-photo-11176614.jpeg?cs=srgb&dl=pexels-natan-machado-fotografia-gastronomica-162809799-11176614.jpg&fm=jpg",
+    "description": "Nikmati Spicy Tuna Roll segar dari SAVORA."
+  },
+  {
+    "id": "shrimp-tempura-roll",
+    "name": "Shrimp Tempura Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.9,
+    "price": 11.390931938498014,
+    "image": "https://images.pexels.com/photos/13869852/pexels-photo-13869852.jpeg?cs=srgb&dl=pexels-bertellifotografia-13869852.jpg&fm=jpg",
+    "description": "Nikmati Shrimp Tempura Roll segar dari SAVORA."
+  },
+  {
+    "id": "philadelphia-roll",
+    "name": "Philadelphia Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 5,
+    "price": 12.380268906428523,
+    "image": "https://images.pexels.com/photos/10295769/pexels-photo-10295769.jpeg?cs=srgb&dl=pexels-valeriya-10295769.jpg&fm=jpg",
+    "description": "Nikmati Philadelphia Roll segar dari SAVORA."
+  },
+  {
+    "id": "ebi-nigiri",
+    "name": "Ebi Nigiri",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.7,
+    "price": 16.349540157343,
+    "image": "https://images.pexels.com/photos/9210/food-japanese-food-photography-sushi.jpg?cs=srgb&dl=pexels-clickerhappy-9210.jpg&fm=jpg",
+    "description": "Nikmati Ebi Nigiri segar dari SAVORA."
+  },
+  {
+    "id": "rainbow-roll",
+    "name": "Rainbow Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.8,
+    "price": 17.14242447742215,
+    "image": "https://images.pexels.com/photos/31286666/pexels-photo-31286666.jpeg?cs=srgb&dl=pexels-luisa-andalecio-2150540126-31286666.jpg&fm=jpg",
+    "description": "Nikmati Rainbow Roll segar dari SAVORA."
+  },
+  {
+    "id": "unagi-roll",
+    "name": "Unagi Roll",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 4.9,
+    "price": 9.726476999445849,
+    "image": "https://images.pexels.com/photos/28291553/pexels-photo-28291553.jpeg?cs=srgb&dl=pexels-valeriya-28291553.jpg&fm=jpg",
+    "description": "Nikmati Unagi Roll segar dari SAVORA."
+  },
+  {
+    "id": "signature-sushi-platter",
+    "name": "Signature Sushi Platter",
+    "restaurant": "SAVORA Kitchen",
+    "category": "sushi",
+    "rating": 5,
+    "price": 12.469440805555683,
+    "image": "https://images.pexels.com/photos/36317035/pexels-photo-36317035.jpeg?cs=srgb&dl=pexels-davegarcia-36317035.jpg&fm=jpg",
+    "description": "Nikmati Signature Sushi Platter segar dari SAVORA."
+  },
+  {
+    "id": "chicken-teriyaki-don",
+    "name": "Chicken Teriyaki Don",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.7,
+    "price": 8.953195954590045,
+    "image": "https://images.pexels.com/photos/35267281/pexels-photo-35267281.jpeg?cs=srgb&dl=pexels-miltonphotography-35267281.jpg&fm=jpg",
+    "description": "Nikmati Chicken Teriyaki Don segar dari SAVORA."
+  },
+  {
+    "id": "beef-yakiniku-bowl",
+    "name": "Beef Yakiniku Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.8,
+    "price": 10.374766686858607,
+    "image": "https://images.pexels.com/photos/5604829/pexels-photo-5604829.png?cs=srgb&dl=pexels-cphbythea-5604829.jpg&fm=jpg",
+    "description": "Nikmati Beef Yakiniku Bowl segar dari SAVORA."
+  },
+  {
+    "id": "chicken-katsu-curry",
+    "name": "Chicken Katsu Curry",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.9,
+    "price": 15.879420196095287,
+    "image": "https://images.pexels.com/photos/1306548/pexels-photo-1306548.jpeg?cs=srgb&dl=pexels-suzyhazelwood-1306548.jpg&fm=jpg",
+    "description": "Nikmati Chicken Katsu Curry segar dari SAVORA."
+  },
+  {
+    "id": "spicy-korean-chicken-bowl",
+    "name": "Spicy Korean Chicken Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 5,
+    "price": 17.053133094353868,
+    "image": "https://images.pexels.com/photos/10294598/pexels-photo-10294598.jpeg?cs=srgb&dl=pexels-maydawin-10294598.jpg&fm=jpg",
+    "description": "Nikmati Spicy Korean Chicken Bowl segar dari SAVORA."
+  },
+  {
+    "id": "salmon-rice-bowl",
+    "name": "Salmon Rice Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.7,
+    "price": 17.253523549234288,
+    "image": "https://images.pexels.com/photos/8108020/pexels-photo-8108020.jpeg?cs=srgb&dl=pexels-mart-production-8108020.jpg&fm=jpg",
+    "description": "Nikmati Salmon Rice Bowl segar dari SAVORA."
+  },
+  {
+    "id": "tuna-poke-bowl",
+    "name": "Tuna Poke Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.8,
+    "price": 11.454543259520722,
+    "image": "https://images.pexels.com/photos/8108069/pexels-photo-8108069.jpeg?cs=srgb&dl=pexels-mart-production-8108069.jpg&fm=jpg",
+    "description": "Nikmati Tuna Poke Bowl segar dari SAVORA."
+  },
+  {
+    "id": "gyudon-beef-bowl",
+    "name": "Gyudon Beef Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.9,
+    "price": 13.752570861985932,
+    "image": "https://images.pexels.com/photos/17424346/pexels-photo-17424346.jpeg?cs=srgb&dl=pexels-bphet-17424346.jpg&fm=jpg",
+    "description": "Nikmati Gyudon Beef Bowl segar dari SAVORA."
+  },
+  {
+    "id": "black-pepper-beef-bowl",
+    "name": "Black Pepper Beef Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 5,
+    "price": 15.964774997002092,
+    "image": "https://images.pexels.com/photos/15387051/pexels-photo-15387051.jpeg?cs=srgb&dl=pexels-yesehoon-15387051.jpg&fm=jpg",
+    "description": "Nikmati Black Pepper Beef Bowl segar dari SAVORA."
+  },
+  {
+    "id": "crispy-chicken-rice-bowl",
+    "name": "Crispy Chicken Rice Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.7,
+    "price": 15.406906767966717,
+    "image": "https://images.pexels.com/photos/8956718/pexels-photo-8956718.jpeg?cs=srgb&dl=pexels-makafood-82669418-8956718.jpg&fm=jpg",
+    "description": "Nikmati Crispy Chicken Rice Bowl segar dari SAVORA."
+  },
+  {
+    "id": "shrimp-teriyaki-bowl",
+    "name": "Shrimp Teriyaki Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.8,
+    "price": 18.215883333972858,
+    "image": "https://images.pexels.com/photos/5850339/pexels-photo-5850339.jpeg?cs=srgb&dl=pexels-fox-58267-5850339.jpg&fm=jpg",
+    "description": "Nikmati Shrimp Teriyaki Bowl segar dari SAVORA."
+  },
+  {
+    "id": "japanese-curry-rice",
+    "name": "Japanese Curry Rice",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 4.9,
+    "price": 10.65237784032933,
+    "image": "https://images.pexels.com/photos/31346219/pexels-photo-31346219.jpeg?cs=srgb&dl=pexels-tugba-31346219.jpg&fm=jpg",
+    "description": "Nikmati Japanese Curry Rice segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-rice-bowl",
+    "name": "Signature SAVORA Rice Bowl",
+    "restaurant": "SAVORA Kitchen",
+    "category": "rice-bowls",
+    "rating": 5,
+    "price": 11.65230145618881,
+    "image": "https://images.pexels.com/photos/11668705/pexels-photo-11668705.jpeg?cs=srgb&dl=pexels-markus-winkler-1430818-11668705.jpg&fm=jpg",
+    "description": "Nikmati Signature SAVORA Rice Bowl segar dari SAVORA."
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.7,
+    "price": 10.970515486575458,
+    "image": "https://images.pexels.com/photos/31637793/pexels-photo-31637793.jpeg?cs=srgb&dl=pexels-gu-ko-2150570603-31637793.jpg&fm=jpg",
+    "description": "Nikmati Spaghetti Bolognese segar dari SAVORA."
+  },
+  {
+    "id": "fettuccine-alfredo",
+    "name": "Fettuccine Alfredo",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.8,
+    "price": 12.93825646431416,
+    "image": "https://images.pexels.com/photos/31637792/pexels-photo-31637792.jpeg?cs=srgb&dl=pexels-gu-ko-2150570603-31637792.jpg&fm=jpg",
+    "description": "Nikmati Fettuccine Alfredo segar dari SAVORA."
+  },
+  {
+    "id": "carbonara-pasta",
+    "name": "Carbonara Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.9,
+    "price": 14.665735081856337,
+    "image": "https://images.pexels.com/photos/31637791/pexels-photo-31637791.jpeg?cs=srgb&dl=pexels-gu-ko-2150570603-31637791.jpg&fm=jpg",
+    "description": "Nikmati Carbonara Pasta segar dari SAVORA."
+  },
+  {
+    "id": "aglio-e-olio",
+    "name": "Aglio e Olio",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 5,
+    "price": 15.824332897251853,
+    "image": "https://images.pexels.com/photos/546945/pexels-photo-546945.jpeg?cs=srgb&dl=pexels-maurijn-pach-166875-546945.jpg&fm=jpg",
+    "description": "Nikmati Aglio e Olio segar dari SAVORA."
+  },
+  {
+    "id": "spicy-arrabbiata",
+    "name": "Spicy Arrabbiata",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.7,
+    "price": 19.559401626872695,
+    "image": "https://images.pexels.com/photos/14070585/pexels-photo-14070585.jpeg?cs=srgb&dl=pexels-vasilis-michalopoulos-342800152-14070585.jpg&fm=jpg",
+    "description": "Nikmati Spicy Arrabbiata segar dari SAVORA."
+  },
+  {
+    "id": "pesto-chicken-pasta",
+    "name": "Pesto Chicken Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.8,
+    "price": 10.158138806133913,
+    "image": "https://images.pexels.com/photos/30622085/pexels-photo-30622085.jpeg?cs=srgb&dl=pexels-shootsaga-30622085.jpg&fm=jpg",
+    "description": "Nikmati Pesto Chicken Pasta segar dari SAVORA."
+  },
+  {
+    "id": "seafood-marinara-pasta",
+    "name": "Seafood Marinara Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.9,
+    "price": 12.806516577126253,
+    "image": "https://images.pexels.com/photos/19098022/pexels-photo-19098022.png?cs=srgb&dl=pexels-saif-allah-dawoud-576915631-19098022.jpg&fm=jpg",
+    "description": "Nikmati Seafood Marinara Pasta segar dari SAVORA."
+  },
+  {
+    "id": "creamy-mushroom-pasta",
+    "name": "Creamy Mushroom Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 5,
+    "price": 14.18317637262362,
+    "image": "https://images.pexels.com/photos/14930762/pexels-photo-14930762.jpeg?cs=srgb&dl=pexels-shameel-mukkath-3421394-14930762.jpg&fm=jpg",
+    "description": "Nikmati Creamy Mushroom Pasta segar dari SAVORA."
+  },
+  {
+    "id": "mac-and-cheese",
+    "name": "Mac and Cheese",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.7,
+    "price": 15.220543604763408,
+    "image": "https://images.pexels.com/photos/5640019/pexels-photo-5640019.jpeg?cs=srgb&dl=pexels-shameel-mukkath-3421394-5640019.jpg&fm=jpg",
+    "description": "Nikmati Mac and Cheese segar dari SAVORA."
+  },
+  {
+    "id": "lasagna",
+    "name": "Lasagna",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.8,
+    "price": 17.889360303637154,
+    "image": "https://images.pexels.com/photos/5640048/pexels-photo-5640048.jpeg?cs=srgb&dl=pexels-shameel-mukkath-3421394-5640048.jpg&fm=jpg",
+    "description": "Nikmati Lasagna segar dari SAVORA."
+  },
+  {
+    "id": "truffle-mushroom-pasta",
+    "name": "Truffle Mushroom Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 4.9,
+    "price": 9.471825794814155,
+    "image": "https://images.pexels.com/photos/5640046/pexels-photo-5640046.jpeg?cs=srgb&dl=pexels-shameel-mukkath-3421394-5640046.jpg&fm=jpg",
+    "description": "Nikmati Truffle Mushroom Pasta segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-pasta",
+    "name": "Signature SAVORA Pasta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "pasta",
+    "rating": 5,
+    "price": 10.17521580669235,
+    "image": "https://images.pexels.com/photos/31269842/pexels-photo-31269842.jpeg?cs=srgb&dl=pexels-bon-appetit-2097728995-31269842.jpg&fm=jpg",
+    "description": "Nikmati Signature SAVORA Pasta segar dari SAVORA."
+  },
+  {
+    "id": "iced-latte",
+    "name": "Iced Latte",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.7,
+    "price": 10.459408179638661,
+    "image": "https://www.thecocktaildb.com/images/media/drink/2x8thr1504816928.jpg",
+    "description": "Nikmati Iced Latte segar dari SAVORA."
+  },
+  {
+    "id": "strawberry-milkshake",
+    "name": "Strawberry Milkshake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.8,
+    "price": 13.714471570986467,
+    "image": "https://www.thecocktaildb.com/images/media/drink/l3cd7f1504818306.jpg",
+    "description": "Nikmati Strawberry Milkshake segar dari SAVORA."
+  },
+  {
+    "id": "chocolate-milkshake",
+    "name": "Chocolate Milkshake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.9,
+    "price": 12.738982378653064,
+    "image": "https://www.thecocktaildb.com/images/media/drink/tqpvqp1472668328.jpg",
+    "description": "Nikmati Chocolate Milkshake segar dari SAVORA."
+  },
+  {
+    "id": "mango-smoothie",
+    "name": "Mango Smoothie",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 5,
+    "price": 14.01590955995433,
+    "image": "https://www.thecocktaildb.com/images/media/drink/xuxpxt1479209317.jpg",
+    "description": "Nikmati Mango Smoothie segar dari SAVORA."
+  },
+  {
+    "id": "peach-iced-tea",
+    "name": "Peach Iced Tea",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.7,
+    "price": 18.852905822245642,
+    "image": "https://www.thecocktaildb.com/images/media/drink/v0at4i1582478473.jpg",
+    "description": "Nikmati Peach Iced Tea segar dari SAVORA."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.8,
+    "price": 11.238578560252243,
+    "image": "https://www.thecocktaildb.com/images/media/drink/rhhwmp1493067619.jpg",
+    "description": "Nikmati Matcha Latte segar dari SAVORA."
+  },
+  {
+    "id": "fresh-orange-juice",
+    "name": "Fresh Orange Juice",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.9,
+    "price": 11.027812585389707,
+    "image": "https://www.thecocktaildb.com/images/media/drink/l74qo91582480316.jpg",
+    "description": "Nikmati Fresh Orange Juice segar dari SAVORA."
+  },
+  {
+    "id": "lemon-mojito",
+    "name": "Lemon Mojito",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 5,
+    "price": 14.530176251059814,
+    "image": "https://www.thecocktaildb.com/images/media/drink/808mxk1487602471.jpg",
+    "description": "Nikmati Lemon Mojito segar dari SAVORA."
+  },
+  {
+    "id": "blueberry-smoothie",
+    "name": "Blueberry Smoothie",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.7,
+    "price": 17.665111084880436,
+    "image": "https://www.thecocktaildb.com/images/media/drink/xwtptq1441247579.jpg",
+    "description": "Nikmati Blueberry Smoothie segar dari SAVORA."
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "Caramel Macchiato",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.8,
+    "price": 18.61860367079726,
+    "image": "https://www.thecocktaildb.com/images/media/drink/1mvjxg1504348579.jpg",
+    "description": "Nikmati Caramel Macchiato segar dari SAVORA."
+  },
+  {
+    "id": "strawberry-lemonade",
+    "name": "Strawberry Lemonade",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 4.9,
+    "price": 8.010592605305419,
+    "image": "https://www.thecocktaildb.com/images/media/drink/h5za6y1582477994.jpg",
+    "description": "Nikmati Strawberry Lemonade segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-drink",
+    "name": "Signature SAVORA Drink",
+    "restaurant": "SAVORA Kitchen",
+    "category": "drinks",
+    "rating": 5,
+    "price": 10.235019043439978,
+    "image": "https://www.thecocktaildb.com/images/media/drink/xz8igv1504888995.jpg",
+    "description": "Nikmati Signature SAVORA Drink segar dari SAVORA."
+  },
+  {
+    "id": "strawberry-cheesecake",
+    "name": "Strawberry Cheesecake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.7,
+    "price": 10.007814197153522,
+    "image": "https://images.pexels.com/photos/31868442/pexels-photo-31868442.jpeg?cs=srgb&dl=pexels-uri-cherni-1893873001-31868442.jpg&fm=jpg",
+    "description": "Nikmati Strawberry Cheesecake segar dari SAVORA."
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.8,
+    "price": 10.056245587906536,
+    "image": "https://images.pexels.com/photos/39240989/pexels-photo-39240989.jpeg?cs=srgb&dl=pexels-vi-t-anh-nguy-n-2150409023-39240989.jpg&fm=jpg",
+    "description": "Nikmati Tiramisu segar dari SAVORA."
+  },
+  {
+    "id": "chocolate-lava-cake",
+    "name": "Chocolate Lava Cake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.9,
+    "price": 14.52060515113663,
+    "image": "https://images.pexels.com/photos/12927170/pexels-photo-12927170.jpeg?cs=srgb&dl=pexels-enginakyurt-12927170.jpg&fm=jpg",
+    "description": "Nikmati Chocolate Lava Cake segar dari SAVORA."
+  },
+  {
+    "id": "red-velvet-cake",
+    "name": "Red Velvet Cake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 5,
+    "price": 16.13396700165061,
+    "image": "https://images.pexels.com/photos/14996603/pexels-photo-14996603.jpeg?cs=srgb&dl=pexels-sylwester-ficek-154797634-14996603.jpg&fm=jpg",
+    "description": "Nikmati Red Velvet Cake segar dari SAVORA."
+  },
+  {
+    "id": "belgian-chocolate-brownie",
+    "name": "Belgian Chocolate Brownie",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.7,
+    "price": 17.34884333529101,
+    "image": "https://images.pexels.com/photos/16544183/pexels-photo-16544183.jpeg?cs=srgb&dl=pexels-bernhard-hagen-45078018-16544183.jpg&fm=jpg",
+    "description": "Nikmati Belgian Chocolate Brownie segar dari SAVORA."
+  },
+  {
+    "id": "classic-waffles",
+    "name": "Classic Waffles",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.8,
+    "price": 11.83530386482316,
+    "image": "https://images.pexels.com/photos/11745425/pexels-photo-11745425.jpeg?cs=srgb&dl=pexels-alex-kad-196942-11745425.jpg&fm=jpg",
+    "description": "Nikmati Classic Waffles segar dari SAVORA."
+  },
+  {
+    "id": "berry-waffles",
+    "name": "Berry Waffles",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.9,
+    "price": 13.47791742848176,
+    "image": "https://images.pexels.com/photos/11745450/pexels-photo-11745450.jpeg?cs=srgb&dl=pexels-alex-kad-196942-11745450.jpg&fm=jpg",
+    "description": "Nikmati Berry Waffles segar dari SAVORA."
+  },
+  {
+    "id": "chocolate-croissant",
+    "name": "Chocolate Croissant",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 5,
+    "price": 15.080994573980055,
+    "image": "https://images.pexels.com/photos/11745423/pexels-photo-11745423.jpeg?cs=srgb&dl=pexels-alex-kad-196942-11745423.jpg&fm=jpg",
+    "description": "Nikmati Chocolate Croissant segar dari SAVORA."
+  },
+  {
+    "id": "vanilla-panna-cotta",
+    "name": "Vanilla Panna Cotta",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.7,
+    "price": 16.049704359083307,
+    "image": "https://images.pexels.com/photos/8176299/pexels-photo-8176299.jpeg?cs=srgb&dl=pexels-danikprihodko-8176299.jpg&fm=jpg",
+    "description": "Nikmati Vanilla Panna Cotta segar dari SAVORA."
+  },
+  {
+    "id": "strawberry-shortcake",
+    "name": "Strawberry Shortcake",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.8,
+    "price": 16.714805326876704,
+    "image": "https://images.pexels.com/photos/8753563/pexels-photo-8753563.jpeg?cs=srgb&dl=pexels-picsfast-8753563.jpg&fm=jpg",
+    "description": "Nikmati Strawberry Shortcake segar dari SAVORA."
+  },
+  {
+    "id": "chocolate-mousse",
+    "name": "Chocolate Mousse",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 4.9,
+    "price": 11.30394434534902,
+    "image": "https://images.pexels.com/photos/13760716/pexels-photo-13760716.jpeg?cs=srgb&dl=pexels-huseyin-fatih-ozden-83497050-13760716.jpg&fm=jpg",
+    "description": "Nikmati Chocolate Mousse segar dari SAVORA."
+  },
+  {
+    "id": "signature-savora-dessert",
+    "name": "Signature SAVORA Dessert",
+    "restaurant": "SAVORA Kitchen",
+    "category": "desserts",
+    "rating": 5,
+    "price": 10.234921428869729,
+    "image": "https://images.pexels.com/photos/18560660/pexels-photo-18560660.jpeg?cs=srgb&dl=pexels-anna-krupa-510283934-18560660.jpg&fm=jpg",
+    "description": "Nikmati Signature SAVORA Dessert segar dari SAVORA."
+  }
+]

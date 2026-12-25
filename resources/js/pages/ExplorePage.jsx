@@ -1,29 +1,46 @@
-import React, { useMemo, useState } from 'react';
-import { Search, Star, Plus, Check, SlidersHorizontal } from 'lucide-react';
-import { categories, allDishes } from '../data/savoraData';
+import React, { useEffect, useMemo, useState } from 'react';
+import { Search, Plus, Check, SlidersHorizontal } from 'lucide-react';
 import { useSavora } from '../context/SavoraContext';
 
 export default function ExplorePage() {
     const [searchQuery, setSearchQuery] = useState('');
     const [selectedCategory, setSelectedCategory] = useState('all');
     const [sortBy, setSortBy] = useState('popular');
+    const [categories, setCategories] = useState([]);
+    const [products, setProducts] = useState([]);
+    const [loading, setLoading] = useState(true);
     const { addToCart, addedDishId } = useSavora();
+
+    useEffect(() => {
+        fetch('/api/categories')
+            .then((res) => res.json())
+            .then((data) => setCategories(data))
+            .catch(() => setCategories([]));
+    }, []);
+
+    useEffect(() => {
+        setLoading(true);
+        const url =
+            selectedCategory === 'all'
+                ? '/api/products'
+                : `/api/products?category=${selectedCategory}`;
+        fetch(url)
+            .then((res) => res.json())
+            .then((data) => setProducts(Array.isArray(data) ? data : []))
+            .catch(() => setProducts([]))
+            .finally(() => setLoading(false));
+    }, [selectedCategory]);
 
     const filteredDishes = useMemo(() => {
         const query = searchQuery.trim().toLowerCase();
-        const items = allDishes.filter((dish) => {
-            const matchesCategory =
-                selectedCategory === 'all' || dish.category === selectedCategory;
+        const items = products.filter((dish) => {
             const matchesQuery =
                 !query ||
                 dish.name.toLowerCase().includes(query) ||
-                dish.restaurant.toLowerCase().includes(query);
-            return matchesCategory && matchesQuery;
+                (dish.description || '').toLowerCase().includes(query);
+            return matchesQuery;
         });
 
-        if (sortBy === 'rating') {
-            return [...items].sort((a, b) => b.rating - a.rating);
-        }
         if (sortBy === 'price-asc') {
             return [...items].sort((a, b) => a.price - b.price);
         }
@@ -31,7 +48,7 @@ export default function ExplorePage() {
             return [...items].sort((a, b) => b.price - a.price);
         }
         return items;
-    }, [searchQuery, selectedCategory, sortBy]);
+    }, [products, searchQuery, sortBy]);
 
     return (
         <div className="bg-white">
@@ -86,7 +103,7 @@ export default function ExplorePage() {
 
             {/* Category Filter Pills & Listings */}
             <section className="max-w-[1240px] mx-auto px-6 py-12">
-                <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-3 mb-8">
+                <div className="flex flex-wrap items-center justify-center gap-2.5 pb-3 mb-8">
                     <button
                         type="button"
                         onClick={() => setSelectedCategory('all')}
@@ -100,11 +117,11 @@ export default function ExplorePage() {
                     </button>
                     {categories.map((cat) => (
                         <button
-                            key={cat.id}
+                            key={cat.slug}
                             type="button"
-                            onClick={() => setSelectedCategory(cat.id)}
+                            onClick={() => setSelectedCategory(cat.slug)}
                             className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-[13px] font-semibold shrink-0 transition-colors cursor-pointer ${
-                                selectedCategory === cat.id
+                                selectedCategory === cat.slug
                                     ? 'bg-[#F36B16] text-white'
                                     : 'bg-white text-[#202020] border border-[#EEEEEE] hover:bg-[#FFF7EF]'
                             }`}
@@ -119,17 +136,22 @@ export default function ExplorePage() {
                     ))}
                 </div>
 
-                {/* Results Count */}
-                <div className="flex items-center justify-between mb-6">
-                    <h2 className="text-[20px] font-bold text-[#202020]">
+                {/* Header */}
+                <div className="flex flex-col items-center text-center gap-1 mb-9">
+                    <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
                         Daftar Makanan Populer
                     </h2>
+                    <p className="mt-1.5 text-[15px] text-[#777777]">
+                        Makanan lezat pilihan untuk Anda.
+                    </p>
                     <span className="text-[13px] font-medium text-[#777777]">
                         {filteredDishes.length} {filteredDishes.length === 1 ? 'hidangan' : 'hidangan'} ditemukan
                     </span>
                 </div>
 
-                {filteredDishes.length === 0 ? (
+                {loading ? (
+                    <div className="py-12 text-center text-[#777777]">Memuat menu...</div>
+                ) : filteredDishes.length === 0 ? (
                     <div className="rounded-2xl border border-[#EEEEEE] bg-[#FFF7EF]/50 p-12 text-center">
                         <p className="text-[16px] font-bold text-[#202020]">Tidak ada hidangan yang cocok dengan filter</p>
                         <p className="mt-1 text-[14px] text-[#777777]">
@@ -161,32 +183,26 @@ export default function ExplorePage() {
                                             alt={dish.name}
                                             className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                                         />
-                                        <div className="absolute top-3 left-3 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/95 border border-[#EEEEEE] shadow-xs">
-                                            <Star className="w-3.5 h-3.5 text-[#F36B16] fill-[#F36B16]" />
-                                            <span className="text-[12px] font-bold text-[#202020]">
-                                                {dish.rating}
-                                            </span>
-                                        </div>
                                     </div>
 
                                     <div className="p-4 flex flex-col flex-1 justify-between">
                                         <div>
-                                            <h3 className="text-[16px] font-bold text-[#202020] leading-snug">
+                                            <h3 className="text-[16px] font-bold text-[#202020] leading-snug line-clamp-2 min-h-[2.5rem]">
                                                 {dish.name}
                                             </h3>
-                                            <p className="mt-1 text-[13px] text-[#777777]">
-                                                {dish.restaurant}
+                                            <p className="mt-1 text-[13px] text-[#777777] line-clamp-2">
+                                                {dish.description}
                                             </p>
                                         </div>
 
                                         <div className="mt-5 flex items-center justify-between gap-3">
-                                            <span className="text-[18px] font-extrabold text-[#202020]">
-                                                ${dish.price.toFixed(2)}
+                                            <span className="text-[18px] font-extrabold text-[#202020] whitespace-nowrap">
+                                                Rp {Number(dish.price).toLocaleString('id-ID')}
                                             </span>
                                             <button
                                                 type="button"
                                                 onClick={() => addToCart(dish)}
-                                                className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 cursor-pointer ${
+                                                className={`inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-[13px] font-semibold transition-all duration-200 cursor-pointer whitespace-nowrap ${
                                                     isJustDitambahkan
                                                         ? 'bg-[#202020] text-white'
                                                         : 'bg-[#F36B16] hover:bg-[#DF5D0C] text-white shadow-xs'
@@ -194,13 +210,13 @@ export default function ExplorePage() {
                                             >
                                                 {isJustDitambahkan ? (
                                                     <>
-                                                        <Check className="w-4 h-4" />
+                                                        <Check className="w-4 h-4 shrink-0" />
                                                         <span>Ditambahkan</span>
                                                     </>
                                                 ) : (
                                                     <>
-                                                        <Plus className="w-4 h-4" />
-                                                        <span>Tambah ke Keranjang</span>
+                                                        <Plus className="w-4 h-4 shrink-0" />
+                                                        <span>Tambah</span>
                                                     </>
                                                 )}
                                             </button>
