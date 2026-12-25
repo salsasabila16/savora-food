@@ -39,7 +39,7 @@ class DatabaseSeeder extends Seeder
                     'category_id' => $categoryId,
                     'name' => $item['name'],
                     'description' => $item['description'] ?? null,
-                    'price' => round(((float) $item['price']) * 15000, 2),
+                    'price' => (float) $item['price'],
                     'image' => $item['image'] ?? null,
                     'is_available' => true,
                 ]

@@ -137,16 +137,16 @@ export default function ExplorePage() {
                 </div>
 
                 {/* Header */}
-                <div className="flex flex-col items-center text-center gap-1 mb-9">
+                <div className="flex flex-col items-center text-center gap-1 mb-9 mt-20">
                     <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
                         Daftar Makanan Populer
                     </h2>
-                    <p className="mt-1.5 text-[15px] text-[#777777]">
-                        Makanan lezat pilihan untuk Anda.
+                    <p className="text-[15px] font-bold text-[#202020]">
+                        Makanan lezat pilihan untuk Anda.{' '}
+                        <span className="font-medium text-[#F36B16]">
+                            {filteredDishes.length} {filteredDishes.length === 1 ? 'hidangan' : 'hidangan'} ditemukan
+                        </span>
                     </p>
-                    <span className="text-[13px] font-medium text-[#777777]">
-                        {filteredDishes.length} {filteredDishes.length === 1 ? 'hidangan' : 'hidangan'} ditemukan
-                    </span>
                 </div>
 
                 {loading ? (
@@ -169,7 +169,7 @@ export default function ExplorePage() {
                         </button>
                     </div>
                 ) : (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
                         {filteredDishes.map((dish) => {
                             const isJustDitambahkan = addedDishId === dish.id;
                             return (

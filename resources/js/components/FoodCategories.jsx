@@ -17,7 +17,7 @@ export default function FoodCategories({ selectedCategory, onSelectCategory }) {
                         <button
                             type="button"
                             onClick={() => onSelectCategory(null)}
-                            className="mt-2 text-[14px] font-semibold text-[#F36B16] hover:text-[#DF5D0C] cursor-pointer"
+                            className="sr-only"
                         >
                             Hapus filter
                         </button>
