@@ -7,6 +7,7 @@ const steps = [
         description: 'Buka aplikasi SAVORA dan temukan berbagai restoran terdekat di sekitar Anda. Lihat menu lengkap, foto hidangan, harga, dan ulasan pelanggan untuk membantu Anda memilih tempat makan favorit dengan mudah dan cepat.',
         image: '/images/restaurants/Jelajahi Restoran.png',
         imageSide: 'left',
+        imageSize: 'lg',
     },
     {
         number: '02',
@@ -14,6 +15,7 @@ const steps = [
         description: 'Pilih makanan dan minuman favorit Anda, tambahkan ke keranjang, lalu selesaikan pembayaran dengan metode yang aman dan nyaman. Anda juga dapat menambahkan catatan khusus untuk restoran sebelum pesanan dikirim.',
         image: '/images/restaurants/Buat-pesanan.png',
         imageSide: 'right',
+        imageSize: 'lg',
     },
     {
         number: '03',
@@ -26,7 +28,7 @@ const steps = [
 
 export default function HowItWorks() {
     return (
-        <section className="bg-[#FFF7EF] py-16 lg:py-20">
+        <section className="bg-white py-16 lg:py-20">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="text-center mb-12">
@@ -53,7 +55,7 @@ export default function HowItWorks() {
                                         <img
                                             src={step.image}
                                             alt={step.title}
-                                            className="w-full max-w-[480px] h-auto object-contain mx-auto"
+                                            className={`w-full h-auto object-contain mx-auto ${step.imageSize === 'lg' ? 'max-w-[560px]' : 'max-w-[480px]'}`}
                                         />
                                     </div>
                                 </div>

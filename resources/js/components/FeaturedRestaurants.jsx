@@ -1,6 +1,6 @@
 import React, { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Star, Clock, Heart, ArrowUpRight, Bike, Plus, Check, ShoppingBag } from 'lucide-react';
+import { Star, Clock, Heart, Bike, Plus, Check, ShoppingBag } from 'lucide-react';
 import { restaurants, allDishes, categories } from '../data/savoraData';
 import { useSavora } from '../context/SavoraContext';
 
@@ -24,24 +24,15 @@ export default function FeaturedRestaurants({ favorites, onToggleFavorite, selec
         <section id="restaurants" className="bg-white py-14 lg:py-16">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
-                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
-                    <div>
-                        <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
-                            {selectedCategory ? activeCategory?.name : 'Restoran Populer'}
-                        </h2>
-                        <p className="mt-1.5 text-[15px] text-[#777777]">
-                            {selectedCategory
-                                ? `Menampilkan ${displayedProducts.length} produk`
-                                : 'Temukan tempat yang disukai semua orang.'}
-                        </p>
-                    </div>
-                    <Link
-                        to="/restaurants"
-                        className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#F36B16] hover:text-[#DF5D0C] transition-colors"
-                    >
-                        <span>Lihat Semua Restoran</span>
-                        <ArrowUpRight className="w-4 h-4" />
-                    </Link>
+                <div className="flex flex-col items-center text-center gap-1 mb-9">
+                    <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
+                        {selectedCategory ? activeCategory?.name : 'Restoran Populer'}
+                    </h2>
+                    <p className="mt-1.5 text-[15px] text-[#777777]">
+                        {selectedCategory
+                            ? `Menampilkan ${displayedProducts.length} produk`
+                            : 'Temukan tempat yang disukai semua orang.'}
+                    </p>
                 </div>
 
                 {selectedCategory ? (

@@ -5,13 +5,10 @@ import { specialOffers } from '../data/savoraData';
 
 export default function SpecialOffers() {
     return (
-        <section id="offers" className="bg-[#FFF7EF] py-16 lg:py-20">
+        <section id="offers" className="bg-white py-16 lg:py-20">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
-                <div className="max-w-[540px] mb-10">
-                    <span className="inline-block text-[12px] font-bold uppercase tracking-[0.1em] text-[#F36B16] mb-2">
-                        Penawaran Eksklusif
-                    </span>
+                <div className="max-w-[540px] mx-auto mb-10 text-center">
                     <h2 className="text-[28px] sm:text-[34px] font-bold text-[#202020] tracking-tight">
                         Promo Spesial
                     </h2>

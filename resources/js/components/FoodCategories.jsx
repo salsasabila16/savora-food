@@ -3,23 +3,21 @@ import { categories } from '../data/savoraData';
 
 export default function FoodCategories({ selectedCategory, onSelectCategory }) {
     return (
-        <section id="categories" className="bg-white mt-4 lg:mt-6 py-14 lg:py-16 border-t border-[#EEEEEE]/70">
+        <section id="categories" className="bg-white mt-4 lg:mt-6 pt-28 lg:pt-32 pb-14 lg:pb-16 border-t border-[#EEEEEE]/70">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
-                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
-                    <div>
-                        <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
-                            Jelajahi Kategori Kami
-                        </h2>
-                        <p className="mt-1.5 text-[15px] text-[#777777]">
-                            Temukan sesuatu yang lezat untuk setiap selera.
-                        </p>
-                    </div>
+                <div className="flex flex-col items-center text-center gap-1 mb-20">
+                    <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
+                        Jelajahi Kategori Kami
+                    </h2>
+                    <p className="mt-1.5 text-[15px] text-[#777777]">
+                        Temukan sesuatu yang lezat untuk setiap selera.
+                    </p>
                     {selectedCategory && (
                         <button
                             type="button"
                             onClick={() => onSelectCategory(null)}
-                            className="self-start sm:self-auto text-[14px] font-semibold text-[#F36B16] hover:text-[#DF5D0C] cursor-pointer"
+                            className="mt-2 text-[14px] font-semibold text-[#F36B16] hover:text-[#DF5D0C] cursor-pointer"
                         >
                             Hapus filter
                         </button>

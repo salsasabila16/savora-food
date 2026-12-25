@@ -7,15 +7,13 @@ export default function PopularDishes({ onAddToCart, addedDishId }) {
         <section id="popular-dishes" className="bg-white py-14 lg:py-16 border-t border-[#EEEEEE]/70">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
-                <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
-                    <div>
-                        <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
-                            Hidangan Populer
-                        </h2>
-                        <p className="mt-1.5 text-[15px] text-[#777777]">
-                            Makanan lezat pilihan untuk Anda.
-                        </p>
-                    </div>
+                <div className="flex flex-col items-center text-center gap-1 mb-9">
+                    <h2 className="text-[28px] sm:text-[32px] font-bold text-[#202020] tracking-tight">
+                        Hidangan Populer
+                    </h2>
+                    <p className="mt-1.5 text-[15px] text-[#777777]">
+                        Makanan lezat pilihan untuk Anda.
+                    </p>
                 </div>
 
                 {/* 4-column Product Grid */}
