@@ -1,5 +1,5 @@
-import React, { useMemo, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import React, { useEffect, useMemo, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useSavora } from '../context/SavoraContext';
 import { popularDishes, recentOrders } from '../data/dashboardData';
 import DashboardDecor from '../components/dashboard/DashboardDecor';
@@ -32,6 +32,12 @@ export default function DashboardPage() {
     const [search, setSearch] = useState('');
     const [category, setCategory] = useState('all');
     const [summaryOpen, setSummaryOpen] = useState(false);
+    const navigate = useNavigate();
+
+    useEffect(() => {
+        if (!user) navigate('/login');
+        else if (user.role === 'admin') navigate('/admin');
+    }, [user, navigate]);
 
     const userName = user?.name || 'Salsa';
 
@@ -54,13 +60,13 @@ export default function DashboardPage() {
     };
 
     return (
-        <div className="relative min-h-screen bg-[#FFF7EF] text-[#17243B]">
+        <div className="relative min-h-screen bg-[#FFF7EF] text-[#17243B] lg:h-screen lg:overflow-hidden">
             <DashboardDecor />
 
-            <div className="relative mx-auto flex w-full gap-3 px-3 py-4 sm:px-4 xl:px-5">
+            <div className="relative mx-auto flex h-auto w-full gap-3 px-3 py-4 sm:px-4 lg:h-full xl:px-5">
                 <DashboardSidebar />
 
-                <div className="min-w-0 flex-1">
+                <div className="flex min-h-0 min-w-0 flex-1 flex-col">
                     <MobileNav />
 
                     <div className="mt-4 lg:mt-0">
@@ -73,7 +79,7 @@ export default function DashboardPage() {
                         />
                     </div>
 
-                    <div className="mt-5 flex items-start gap-5">
+                    <div className="mt-5 flex min-h-0 flex-1 items-start gap-5 overflow-y-auto pr-1">
                         <main className="min-w-0 flex-1 space-y-6 pb-8">
                             {view === 'dashboard' ? (
                                 <>
@@ -119,7 +125,7 @@ export default function DashboardPage() {
                         </main>
 
                         <aside className="hidden w-[310px] shrink-0 xl:block">
-                            <div className="no-scrollbar sticky top-4 max-h-[calc(100vh-2rem)] space-y-4 overflow-y-auto">
+                            <div className="space-y-4">
                                 <BalanceCard />
                                 <OrderSummaryPanel />
                             </div>

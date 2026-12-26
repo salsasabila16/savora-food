@@ -10,6 +10,7 @@ import OffersPage from './pages/OffersPage';
 import CartPage from './pages/CartPage';
 import LoginPage from './pages/LoginPage';
 import DashboardPage from './pages/DashboardPage';
+import AdminDashboardPage from './pages/AdminDashboardPage';
 
 function App() {
     return (
@@ -25,6 +26,7 @@ function App() {
                         <Route path="/login" element={<LoginPage />} />
                     </Route>
                     <Route path="/dashboard" element={<DashboardPage />} />
+                    <Route path="/admin" element={<AdminDashboardPage />} />
                 </Routes>
             </BrowserRouter>
         </SavoraProvider>

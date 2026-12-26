@@ -6,7 +6,10 @@ const USER_STORAGE_KEY = 'savora:user';
 function readStoredUser() {
     try {
         const raw = localStorage.getItem(USER_STORAGE_KEY);
-        return raw ? JSON.parse(raw) : null;
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (parsed && !parsed.role) parsed.role = 'user';
+        return parsed;
     } catch {
         return null;
     }
@@ -38,10 +41,11 @@ export function SavoraProvider({ children }) {
     const [language, setLanguage] = useState('EN');
     const [user, setUser] = useState(readStoredUser);
 
-    const login = ({ email, name } = {}) => {
+    const login = ({ email, name, role } = {}) => {
         const nextUser = {
             name: (name || '').trim() || displayNameFromEmail(email),
             email: email || '',
+            role: role === 'admin' ? 'admin' : 'user',
         };
         setUser(nextUser);
         try {

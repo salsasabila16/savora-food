@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Mail, Lock } from 'lucide-react';
+import { Mail, Lock, ShieldCheck, User } from 'lucide-react';
 import SavoraLogo from '../components/SavoraLogo';
 import { useSavora } from '../context/SavoraContext';
 
@@ -8,13 +8,14 @@ export default function MasukPage() {
     const [isRegisterMode, setIsRegisterMode] = useState(false);
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
+    const [role, setRole] = useState('user');
     const { login } = useSavora();
     const navigate = useNavigate();
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        login({ email });
-        navigate('/dashboard');
+        const nextUser = login({ email, role });
+        navigate(nextUser.role === 'admin' ? '/admin' : '/dashboard');
     };
 
     return (
@@ -37,6 +38,36 @@ export default function MasukPage() {
                     </div>
 
                     <form onSubmit={handleSubmit} className="space-y-4">
+                        <div>
+                            <label className="block text-[13px] font-semibold text-[#202020] mb-1.5">
+                                Masuk Sebagai
+                            </label>
+                            <div className="grid grid-cols-2 gap-2">
+                                <button
+                                    type="button"
+                                    onClick={() => setRole('user')}
+                                    className={`flex items-center justify-center gap-2 h-11 rounded-xl border text-[13px] font-semibold transition-colors ${
+                                        role === 'user'
+                                            ? 'border-[#F36B16] bg-[#FFF3E8] text-[#F36B16]'
+                                            : 'border-[#EEEEEE] text-[#777777] hover:border-[#FF914D]'
+                                    }`}
+                                >
+                                    <User className="w-4 h-4" /> Customer
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setRole('admin')}
+                                    className={`flex items-center justify-center gap-2 h-11 rounded-xl border text-[13px] font-semibold transition-colors ${
+                                        role === 'admin'
+                                            ? 'border-[#F36B16] bg-[#FFF3E8] text-[#F36B16]'
+                                            : 'border-[#EEEEEE] text-[#777777] hover:border-[#FF914D]'
+                                    }`}
+                                >
+                                    <ShieldCheck className="w-4 h-4" /> Admin
+                                </button>
+                            </div>
+                        </div>
+
                         <div>
                             <label
                                 htmlFor="login-email"

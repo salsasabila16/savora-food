@@ -30,7 +30,7 @@ export default function DashboardSidebar() {
     const navigate = useNavigate();
 
     return (
-        <aside className="sticky top-4 hidden h-[calc(100vh-2rem)] w-[235px] shrink-0 flex-col rounded-[28px] bg-white p-4 shadow-[0_8px_30px_rgba(23,36,59,0.05)] lg:flex">
+        <aside className="hidden h-full w-[235px] shrink-0 flex-col rounded-[28px] bg-white p-4 shadow-[0_8px_30px_rgba(23,36,59,0.05)] lg:flex">
             <div className="px-2 pb-5 pt-2">
                 <SavoraLogo />
             </div>
