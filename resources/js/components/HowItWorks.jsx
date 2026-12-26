@@ -28,7 +28,7 @@ const steps = [
 
 export default function HowItWorks() {
     return (
-        <section className="bg-white py-16 lg:py-20">
+        <section className="bg-transparent py-16 lg:py-20">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="text-center mb-12">

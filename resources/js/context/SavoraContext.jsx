@@ -1,6 +1,24 @@
 import React, { createContext, useContext, useState } from 'react';
 
 const SavoraContext = createContext(null);
+const USER_STORAGE_KEY = 'savora:user';
+
+function readStoredUser() {
+    try {
+        const raw = localStorage.getItem(USER_STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+    } catch {
+        return null;
+    }
+}
+
+function displayNameFromEmail(email) {
+    const local = (email || 'Savora User').split('@')[0];
+    return local
+        .replace(/[._-]+/g, ' ')
+        .replace(/\b\w/g, (c) => c.toUpperCase())
+        .trim();
+}
 
 export function SavoraProvider({ children }) {
     const [favorites, setFavorites] = useState(['ember-burger-house']);
@@ -18,6 +36,30 @@ export function SavoraProvider({ children }) {
     ]);
     const [addedDishId, setAddedDishId] = useState(null);
     const [language, setLanguage] = useState('EN');
+    const [user, setUser] = useState(readStoredUser);
+
+    const login = ({ email, name } = {}) => {
+        const nextUser = {
+            name: (name || '').trim() || displayNameFromEmail(email),
+            email: email || '',
+        };
+        setUser(nextUser);
+        try {
+            localStorage.setItem(USER_STORAGE_KEY, JSON.stringify(nextUser));
+        } catch {
+            // ignore storage errors (private mode)
+        }
+        return nextUser;
+    };
+
+    const logout = () => {
+        setUser(null);
+        try {
+            localStorage.removeItem(USER_STORAGE_KEY);
+        } catch {
+            // ignore storage errors
+        }
+    };
 
     const toggleFavorite = (restaurantId) => {
         setFavorites((prev) =>
@@ -75,6 +117,9 @@ export function SavoraProvider({ children }) {
                 addedDishId,
                 language,
                 setLanguage,
+                user,
+                login,
+                logout,
             }}
         >
             {children}

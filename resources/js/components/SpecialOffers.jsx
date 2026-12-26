@@ -5,7 +5,7 @@ import { specialOffers } from '../data/savoraData';
 
 export default function SpecialOffers() {
     return (
-        <section id="offers" className="bg-white py-16 lg:py-20">
+        <section id="offers" className="bg-transparent py-16 lg:py-20">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="max-w-[540px] mx-auto mb-10 text-center">

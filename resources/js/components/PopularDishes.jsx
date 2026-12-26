@@ -4,7 +4,7 @@ import { popularDishes } from '../data/savoraData';
 
 export default function PopularDishes({ onAddToCart, addedDishId }) {
     return (
-        <section id="popular-dishes" className="bg-white py-14 lg:py-16 border-t border-[#EEEEEE]/70">
+        <section id="popular-dishes" className="bg-transparent py-14 lg:py-16 border-t border-[#EEEEEE]/70">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="flex flex-col items-center text-center gap-1 mb-9">

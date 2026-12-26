@@ -14,6 +14,7 @@
     --color-savora-ink: #202020;
     --color-savora-muted: #777777;
     --color-savora-border: #EEEEEE;
+    --breakpoint-wide: 1400px;
 }
 
 html {

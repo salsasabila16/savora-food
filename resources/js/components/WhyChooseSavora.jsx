@@ -2,7 +2,7 @@ import React from 'react';
 
 export default function WhyChooseSavora() {
     return (
-        <section className="py-12 lg:py-16 bg-white">
+        <section className="py-12 lg:py-16 bg-transparent">
             <div className="max-w-[1240px] mx-auto px-6">
                 <div
                     className="relative overflow-hidden rounded-[32px] shadow-[0_20px_50px_rgba(32,32,32,0.06)]"

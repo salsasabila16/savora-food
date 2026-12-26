@@ -3,7 +3,7 @@ import { categories } from '../data/savoraData';
 
 export default function FoodCategories({ selectedCategory, onSelectCategory }) {
     return (
-        <section id="categories" className="bg-white mt-4 lg:mt-6 pt-28 lg:pt-32 pb-14 lg:pb-16 border-t border-[#EEEEEE]/70">
+        <section id="categories" className="bg-transparent mt-4 lg:mt-6 pt-28 lg:pt-32 pb-14 lg:pb-16 border-t border-[#EEEEEE]/70">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="flex flex-col items-center text-center gap-1 mb-20">

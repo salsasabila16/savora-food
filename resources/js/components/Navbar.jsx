@@ -13,7 +13,7 @@ const navLinks = [
 
 export default function Navbar() {
     const [mobileOpen, setMobileOpen] = useState(false);
-    const { totalCartCount, language, setLanguage } = useSavora();
+    const { totalCartCount, language, setLanguage, user } = useSavora();
 
     return (
         <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-sm border-b border-[#EEEEEE]">
@@ -70,19 +70,33 @@ export default function Navbar() {
                         )}
                     </NavLink>
 
-                    {/* Masuk Button */}
-                    <NavLink
-                        to="/login"
-                        className={({ isActive }) =>
-                            `hidden sm:inline-flex items-center justify-center px-5 h-10 rounded-xl text-[14px] font-semibold transition-colors duration-200 ${
-                                isActive
-                                    ? 'bg-[#F36B16] text-white'
-                                    : 'bg-[#202020] hover:bg-[#F36B16] text-white'
-                            }`
-                        }
-                    >
-                        Masuk
-                    </NavLink>
+                    {/* Masuk Button / Dashboard when logged in */}
+                    {user ? (
+                        <NavLink
+                            to="/dashboard"
+                            className="hidden sm:inline-flex items-center gap-2 pl-1.5 pr-4 h-10 rounded-xl bg-[#202020] hover:bg-[#F36B16] text-white text-[14px] font-semibold transition-colors duration-200"
+                        >
+                            <img
+                                src="/images/avatars/avatar-1.jpg"
+                                alt=""
+                                className="w-7 h-7 rounded-lg object-cover"
+                            />
+                            <span>Dashboard</span>
+                        </NavLink>
+                    ) : (
+                        <NavLink
+                            to="/login"
+                            className={({ isActive }) =>
+                                `hidden sm:inline-flex items-center justify-center px-5 h-10 rounded-xl text-[14px] font-semibold transition-colors duration-200 ${
+                                    isActive
+                                        ? 'bg-[#F36B16] text-white'
+                                        : 'bg-[#202020] hover:bg-[#F36B16] text-white'
+                                }`
+                            }
+                        >
+                            Masuk
+                        </NavLink>
+                    )}
 
                     {/* Mobile Menu Toggle */}
                     <button
@@ -118,11 +132,11 @@ export default function Navbar() {
                     ))}
                     <div className="pt-3 border-t border-[#EEEEEE] flex items-center justify-end gap-3">
                         <Link
-                            to="/login"
+                            to={user ? '/dashboard' : '/login'}
                             onClick={() => setMobileOpen(false)}
                             className="flex-1 text-center py-2.5 rounded-xl bg-[#202020] hover:bg-[#F36B16] text-white text-[14px] font-semibold transition-colors"
                         >
-                            Masuk
+                            {user ? 'Dashboard' : 'Masuk'}
                         </Link>
                     </div>
                 </div>

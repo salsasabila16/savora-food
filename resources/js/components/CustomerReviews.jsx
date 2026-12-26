@@ -4,7 +4,7 @@ import { reviews } from '../data/savoraData';
 
 export default function CustomerReviews() {
     return (
-        <section className="bg-white py-16 lg:py-20">
+        <section className="bg-transparent py-16 lg:py-20">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="text-center max-w-[540px] mx-auto mb-12">

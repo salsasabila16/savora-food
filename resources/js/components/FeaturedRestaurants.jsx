@@ -21,7 +21,7 @@ export default function FeaturedRestaurants({ favorites, onToggleFavorite, selec
     }, [selectedCategory]);
 
     return (
-        <section id="restaurants" className="bg-white py-14 lg:py-16">
+        <section id="restaurants" className="bg-transparent py-14 lg:py-16">
             <div className="max-w-[1240px] mx-auto px-6">
                 {/* Header */}
                 <div className="flex flex-col items-center text-center gap-1 mb-9">

@@ -4,25 +4,25 @@ import { ArrowRight } from 'lucide-react';
 
 export default function OrderCTA() {
     return (
-        <section className="py-12 lg:py-16 bg-white">
+        <section className="py-12 lg:py-16 bg-transparent">
             <div className="max-w-[1240px] mx-auto px-6">
-                <div className="relative overflow-hidden rounded-[32px] bg-white border border-[#EEEEEE] shadow-[0_20px_50px_rgba(32,32,32,0.06)]">
+                <div className="relative overflow-hidden rounded-[32px] bg-[#F36B16] border border-[#F36B16] shadow-[0_20px_50px_rgba(243,107,22,0.35)]">
                     {/* Subtle decorative shapes */}
-                    <div className="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-[#F36B16]/8 blur-2xl" />
-                    <div className="pointer-events-none absolute bottom-0 right-1/3 w-64 h-64 rounded-full bg-[#F36B16]/5 blur-3xl" />
+                    <div className="pointer-events-none absolute -top-16 -left-16 w-48 h-48 rounded-full bg-white/15 blur-2xl" />
+                    <div className="pointer-events-none absolute bottom-0 right-1/3 w-64 h-64 rounded-full bg-white/10 blur-3xl" />
 
                     <div className="relative z-10 flex flex-col items-center gap-4 px-8 pt-10 text-center sm:px-12 sm:pt-12 lg:min-h-[280px] lg:flex-row lg:items-center lg:justify-between lg:gap-8 lg:py-0 lg:pl-16 lg:pr-10 lg:text-left">
                         {/* Left: Text + CTA */}
                         <div className="w-full lg:w-[55%]">
-                            <h2 className="text-[24px] sm:text-[28px] lg:text-[34px] font-extrabold text-[#202020] leading-[1.15] tracking-tight">
+                            <h2 className="text-[24px] sm:text-[28px] lg:text-[34px] font-extrabold text-white leading-[1.15] tracking-tight">
                                 Siap Memesan?
                             </h2>
-                            <p className="mt-2.5 text-[14px] sm:text-[15px] text-[#777777] leading-relaxed">
+                            <p className="mt-2.5 text-[14px] sm:text-[15px] text-white/85 leading-relaxed">
                                 Makanan lezat hanya berjarak satu ketukan!
                             </p>
                             <Link
                                 to="/explore"
-                                className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F36B16] hover:bg-[#DF5D0C] text-white text-[14px] font-bold shadow-sm transition-all duration-200 hover:scale-105 hover:shadow-lg"
+                                className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-white/90 text-[#F36B16] text-[14px] font-bold shadow-sm transition-all duration-200 hover:scale-105 hover:shadow-lg"
                             >
                                 <span>Mulai Pesan</span>
                                 <ArrowRight className="w-4 h-4" />
